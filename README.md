@@ -10,3 +10,9 @@ Subscribe (Apple Calendar / iCloud):
 - Mac: Calendar → File → New Calendar Subscription
 
 ⭐ MVDP = Van der Poel starting · 🏆 = Monuments, Grand Tours, Worlds, Olympics
+
+## Victorian Cycling Events
+
+Big rides, sportives and gravel events in Victoria (confirmed dates only):
+
+`webcal://raw.githubusercontent.com/sjben0009/cycling-calendar/main/vic-cycling-events.ics`

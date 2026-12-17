@@ -2005,4 +2005,136 @@ DESCRIPTION:Top 5 stage favourites (early picks – start lists not yet con
  e: tourdownunder.com.au (men's stages start 10:40am ACDT)
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:tac-peoples-ride-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🚲 TAC People's Ride (Cadel Evans race weekend)
+LOCATION:Steampacket Gardens\, Geelong
+DESCRIPTION:Mass-participation ride with Cadel Evans on the pro race course
+ : 114km Classic Cadel (7:00am start) or 63km Hometown Ride. Women's WorldT
+ our race follows the same day\; men's race Sun 31 Jan. Source: cadelevansg
+ reatoceanroadrace.com.au
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peaks-challenge-falls-creek-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:🚲 Peaks Challenge Falls Creek
+LOCATION:Falls Creek\, VIC
+DESCRIPTION:Bicycle Network sportive: 235km loop over Tawonga Gap\, Mount H
+ otham and the back of Falls Creek\, 4000m+ climbing\, 13-hour cut-off. Sou
+ rce: bicyclenetwork.com.au
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beechworth-granite-classic-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:🚲 Beechworth Granite Classic (gravel)
+LOCATION:Beechworth Historic Reserve\, Beechworth\, VIC
+DESCRIPTION:Gravel event weekend Fri 16 – Sun 18 April\, main ride day Sa
+ turday 17 April. Source: raceroster.com (official registration)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:great-ocean-otway-classic-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🚲 Great Ocean & Otway Classic Ride
+LOCATION:Elephant Walk Reserve\, Torquay\, VIC
+DESCRIPTION:Recreational ride: 204km\, 145km Classic or 60km. Entries close
+  Fri 23 April 4pm or when full. Source: raceroster.com (official registrat
+ ion)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amys-gran-fondo-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:🚲 Amy's Great Ocean Road Gran Fondo
+LOCATION:Lorne\, VIC
+DESCRIPTION:Fully closed roads on the Great Ocean Road: 122km Gran Fondo (a
+ ge-category race or recreational ride\, 7:30am start)\, 90km and 45km Medi
+ o Fondo. UCI Gran Fondo World Series qualifier. Source: amysgranfondo.org.
+ au
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:around-the-bay-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:🚲 United Energy Around the Bay
+LOCATION:Albert Park\, Melbourne (135km starts in Geelong)
+DESCRIPTION:Bicycle Network's Port Phillip Bay ride: family ride\, 50km\, 1
+ 00km\, 135km (Geelong start) or the 220km Classic. Source: raceroster.com 
+ (official registration)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bass-coast-cycle-challenge-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:🚲 Bass Coast Cycle Challenge
+LOCATION:Inverloch\, VIC
+DESCRIPTION:Charity ride starting and finishing in Inverloch: 121km\, 85km\
+ , 53km and 40km road rides plus a ~100km gravel ride (incl. Mt Misery). En
+ tries opened 10 Oct 2026. Source: basscoastcyclechallenge.com (organiser l
+ isting)
+URL:https://www.basscoastcyclechallenge.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:great-otway-gravel-grind-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:🚲 (DATE TBC) Great Otway Gravel Grind (gravel)
+LOCATION:Forrest Football Ground\, Forrest\, VIC
+DESCRIPTION:DATE NOT CONFIRMED – estimated from its usual last-weekend-of
+ -February slot (2026: Sat 28 Feb–Sun 1 Mar\, run alongside the Otway Ody
+ ssey MTB). Gran Fondo World Tour gravel event: 106km rally-format course (
+ 2\,750m climbing) and a 49km option in 2026. Source: otwayodyssey.rapidasc
+ ent.com.au (2027 date not yet announced)
+URL:https://otwayodyssey.rapidascent.com.au
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gravelista-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:🚲 (DATE TBC) Gravelista (gravel)
+LOCATION:Seymour Racecourse\, Seymour\, VIC
+DESCRIPTION:DATE NOT CONFIRMED – estimated from its usual late-October Su
+ nday (2024: 27 Oct\, 2025: 26 Oct\, 2026: 25 Oct). State funding secures t
+ he event for 2027. UCI Gravel World Series qualifier with 135km and 95km c
+ ourses plus a 50km ride. May clash with Around the Bay. Source: ucigravelw
+ orldseries.com / raceroster.com (2027 date not yet announced)
+URL:https://ucigravelworldseries.com/en/seymour/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:great-victorian-bike-ride-2027@vic-cycling
+DTSTAMP:20261217T111425Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271127
+SUMMARY:🚲 (DATE TBC) TAC Great Victorian Bike Ride
+LOCATION:Regional Victoria (route TBA)
+DESCRIPTION:DATE NOT CONFIRMED – estimated from the recent Mon–Fri slot
+  in the last full week of November (2025: 24–28 Nov\, 2026: 23–27 Nov)
+ . Five-day supported touring ride with camping\, about 70km a day. Source:
+  bicyclenetwork.com.au (2027 dates and route not yet announced)
+URL:https://bicyclenetwork.com.au/rides-and-events/great-victorian-bike-rid
+ e/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

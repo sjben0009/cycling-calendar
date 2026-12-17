@@ -1,6 +1,6 @@
 # Men's Pro Cycling calendar
 
-Men's pro road racing and cyclocross, confirmed dates only. Updated weekly as new dates are announced.
+Men's pro road racing and cyclocross, plus major Victorian participation rides. Updated daily as new dates are announced.
 
 Subscribe (Apple Calendar / iCloud):
 
@@ -9,10 +9,11 @@ Subscribe (Apple Calendar / iCloud):
 - iPhone: Settings → Apps → Calendar → Accounts → Add Account → Other → Add Subscribed Calendar
 - Mac: Calendar → File → New Calendar Subscription
 
-⭐ MVDP = Van der Poel starting · 🏆 = Monuments, Grand Tours, Worlds, Olympics
+Key:
+- 🏆 = Monuments, Grand Tours, Worlds, Olympics
+- CX = cyclocross
+- 🚲 = Victorian participation rides: big rides, sportives and gravel events
 
-## Victorian Cycling Events
+Pro races: confirmed dates only. Victorian rides: confirmed dates, plus estimated dates marked "(DATE TBC)" until the organiser announces them.
 
-Big rides, sportives and gravel events in Victoria (confirmed dates only):
-
-`webcal://raw.githubusercontent.com/sjben0009/cycling-calendar/main/vic-cycling-events.ics`
+The separate Victorian Cycling Events calendar has been merged into this one and retired.

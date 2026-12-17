@@ -265,18 +265,6 @@ DESCRIPTION:Approx. Melbourne time: start 11am Sun 10 Jan\, winner finishes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:santos-tour-down-under-2027@mens-wt
-DTSTAMP:20261217T011113Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270125
-SUMMARY:Santos Tour Down Under · stages ~11:30am–3pm
-LOCATION:Australia
-DESCRIPTION:Typical daily stage in Melbourne time: starts ~11:30am\, winner
-  finishes ~3pm – varies by stage; estimated from previous editions. Stag
- e race. Source: UCI 2027 calendars\, race organisers and cycling press.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:surf-coast-classic-men-2027@mens-wt
 DTSTAMP:20261217T011113Z
 DTSTART:20270128T000000Z
@@ -595,19 +583,6 @@ DESCRIPTION:Approx. Melbourne time: start 7pm Sat 1 May\, winner finishes ~
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:giro-d-italia-2027@mens-wt
-DTSTAMP:20261217T011113Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270531
-SUMMARY:Giro d'Italia 🏆 · stages ~8:30pm–1am
-LOCATION:Italy
-DESCRIPTION:Typical daily stage in Melbourne time: starts ~8:30pm\, winner 
- finishes ~1am (next day) – varies by stage; estimated from previous edit
- ions. GRAND TOUR. Source: UCI 2027 calendars\, race organisers and cycling
-  press.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tour-auvergne-rh-ne-alpes-formerly-dauphin-2027@mens-wt
 DTSTAMP:20261217T011113Z
 DTSTART;VALUE=DATE:20270606
@@ -645,19 +620,6 @@ DESCRIPTION:Typical daily stage in Melbourne time: starts ~9pm\, winner fin
  ishes ~1am (next day) – varies by stage; estimated from previous edition
  s. Stage race. Source: UCI 2027 calendars\, race organisers and cycling pr
  ess.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tour-de-france-2027@mens-wt
-DTSTAMP:20261217T011113Z
-DTSTART;VALUE=DATE:20270702
-DTEND;VALUE=DATE:20270726
-SUMMARY:Tour de France 🏆 · stages ~8:30pm–1:30am
-LOCATION:France
-DESCRIPTION:Typical daily stage in Melbourne time: starts ~8:30pm\, winner 
- finishes ~1:30am (next day) – varies by stage; estimated from previous e
- ditions. GRAND TOUR. Source: UCI 2027 calendars\, race organisers and cycl
- ing press.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -903,6 +865,796 @@ DESCRIPTION:Typical race day in Melbourne time (road races): starts ~5pm\,
  at). Expected mostly flat/sprinter-friendly. Exact days for each race TBC 
  – men's elite road race likely on the final Sunday (29 Oct). Source: UCI
   calendars\, race organisers and cycling press (checked Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-1@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270702T105000Z
+DTEND:20270702T152000Z
+SUMMARY:Tour de France 🏆 – Stage 1: Edinburgh → Carlisle 🏁 ★★
+ ☆☆☆
+LOCATION:Edinburgh → Carlisle
+DESCRIPTION:Flat / sprint stage\, 185km. Importance: ★★☆☆☆ (2/5 e
+ xpected GC/race significance). Grand Départ in Scotland\; only climb is t
+ he Côte de Melrose. First yellow jersey likely goes to a sprinter. Approx
+ . Melbourne time: start 8:50pm Fri 2 Jul\, winner finishes ~1:20am Sat 3 J
+ ul – estimated from typical stage timings\; official times are published
+  closer to the race. Source: Tour de France 2027 route (presented 22 Oct 2
+ 026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-2@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270703T093500Z
+DTEND:20270703T152000Z
+SUMMARY:Tour de France 🏆 – Stage 2: Keswick → Liverpool 〰️ ★
+ ★☆☆☆
+LOCATION:Keswick → Liverpool
+DESCRIPTION:Hilly stage\, 223km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Five categorised climbs incl. Côte de Jubilee Towe
+ r\; long day\, likely reduced sprint in Liverpool. Approx. Melbourne time:
+  start 7:35pm Sat 3 Jul\, winner finishes ~1:20am Sun 4 Jul – estimated 
+ from typical stage timings\; official times are published closer to the ra
+ ce. Source: Tour de France 2027 route (presented 22 Oct 2026) via procycli
+ nguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-3@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270704T093500Z
+DTEND:20270704T152000Z
+SUMMARY:Tour de France 🏆 – Stage 3: Welshpool → Cardiff 〰️ ★
+ ★★☆☆
+LOCATION:Welshpool → Cardiff
+DESCRIPTION:Hilly stage\, 223km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Côte de Caerphilly (2km at 8.2%) ~12km from the fi
+ nish – punchy finale for Classics riders. Approx. Melbourne time: start 
+ 7:35pm Sun 4 Jul\, winner finishes ~1:20am Mon 5 Jul – estimated from ty
+ pical stage timings\; official times are published closer to the race. Sou
+ rce: Tour de France 2027 route (presented 22 Oct 2026) via procyclinguk.co
+ m
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-4@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270706T105000Z
+DTEND:20270706T152000Z
+SUMMARY:Tour de France 🏆 – Stage 4: Cherbourg-en-Cotentin → Cherbour
+ g-en-Cotentin 〰️ ★★★☆☆
+LOCATION:Cherbourg-en-Cotentin → Cherbourg-en-Cotentin
+DESCRIPTION:Hilly stage\, 171km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Côte du Becquet inside the final 10km and an uphil
+ l finish – first small GC gaps possible. Approx. Melbourne time: start 8
+ :50pm Tue 6 Jul\, winner finishes ~1:20am Wed 7 Jul – estimated from typ
+ ical stage timings\; official times are published closer to the race. Sour
+ ce: Tour de France 2027 route (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-5@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270707T104000Z
+DTEND:20270707T152000Z
+SUMMARY:Tour de France 🏆 – Stage 5: Pontorson → Plumelec 〰️ ★
+ ★★☆☆
+LOCATION:Pontorson → Plumelec
+DESCRIPTION:Hilly stage\, 178km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Finishes on the Côte de Cadoudal (1.7km at 6.2%)\,
+  climbed twice – puncheurs' day\, GC must be attentive. Approx. Melbourn
+ e time: start 8:40pm Wed 7 Jul\, winner finishes ~1:20am Thu 8 Jul – est
+ imated from typical stage timings\; official times are published closer to
+  the race. Source: Tour de France 2027 route (presented 22 Oct 2026) via p
+ rocyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-6@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270708T104000Z
+DTEND:20270708T152000Z
+SUMMARY:Tour de France 🏆 – Stage 6: Vannes → Angers 🏁 ★☆☆
+ ☆☆
+LOCATION:Vannes → Angers
+DESCRIPTION:Flat / sprint stage\, 193km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). No major climbs\; rising false-flat finish 
+ – sprint stage. Approx. Melbourne time: start 8:40pm Thu 8 Jul\, winner 
+ finishes ~1:20am Fri 9 Jul – estimated from typical stage timings\; offi
+ cial times are published closer to the race. Source: Tour de France 2027 r
+ oute (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-7@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270709T110000Z
+DTEND:20270709T153000Z
+SUMMARY:Tour de France 🏆 – Stage 7: Blois → Chambord ⏱️ ★★
+ ★★☆
+LOCATION:Blois → Chambord
+DESCRIPTION:Individual time trial\, 38km. Importance: ★★★★☆ (4/5 
+ expected GC/race significance). First individual time trial\, undulating w
+ ith no major climbs – big chance for Evenepoel-type TT specialists to ga
+ in time. Approx. Melbourne time: start 9pm Fri 9 Jul\, winner finishes ~1:
+ 30am Sat 10 Jul (time trial: first rider off to expected winning ride) –
+  estimated from typical stage timings\; official times are published close
+ r to the race. Source: Tour de France 2027 route (presented 22 Oct 2026) v
+ ia procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-8@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270710T093500Z
+DTEND:20270710T152000Z
+SUMMARY:Tour de France 🏆 – Stage 8: Bourges → Le Creusot 〰️ ★
+ ★☆☆☆
+LOCATION:Bourges → Le Creusot
+DESCRIPTION:Hilly stage\, 224km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Signal d'Uchon (5.7km at 5.7%) near the finish – 
+ breakaway or late attack. Approx. Melbourne time: start 7:35pm Sat 10 Jul\
+ , winner finishes ~1:20am Sun 11 Jul – estimated from typical stage timi
+ ngs\; official times are published closer to the race. Source: Tour de Fra
+ nce 2027 route (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-9@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270711T104000Z
+DTEND:20270711T152000Z
+SUMMARY:Tour de France 🏆 – Stage 9: Villars-les-Dombes → Grand Colom
+ bier ⛰️ ★★★★☆
+LOCATION:Villars-les-Dombes → Grand Colombier
+DESCRIPTION:Mountain stage\, 162km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). First summit finish: Col du Berthiand\, Col de R
+ ichemond\, then Grand Colombier from Culoz (~3\,750m climbing). First real
+  GC showdown. Approx. Melbourne time: start 8:40pm Sun 11 Jul\, winner fin
+ ishes ~1:20am Mon 12 Jul – estimated from typical stage timings\; offici
+ al times are published closer to the race. Source: Tour de France 2027 rou
+ te (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-10@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270713T102500Z
+DTEND:20270713T152000Z
+SUMMARY:Tour de France 🏆 – Stage 10: Annecy → Sallanches ⛰️ ★
+ ★★★☆
+LOCATION:Annecy → Sallanches
+DESCRIPTION:Mountain stage\, 171km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). Col du Plan du Salève\, Montée de Brison and t
+ he Côte de Domancy (2.5km at 9.4%) twice on the 2027 Worlds circuit (~3\,
+ 750m). Approx. Melbourne time: start 8:25pm Tue 13 Jul\, winner finishes ~
+ 1:20am Wed 14 Jul – estimated from typical stage timings\; official time
+ s are published closer to the race. Source: Tour de France 2027 route (pre
+ sented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-11@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270714T110000Z
+DTEND:20270714T152000Z
+SUMMARY:Tour de France 🏆 – Stage 11: Cluses → Les Saisies ⛰️ ★
+ ★★★★
+LOCATION:Cluses → Les Saisies
+DESCRIPTION:Mountain stage\, 150km. Importance: ★★★★★ (5/5 expect
+ ed GC/race significance). Bastille Day summit finish: Colombière\, Croix 
+ Fry\, Forclaz de Queige\, Col du Pré and Montée de Bisanne to Les Saisie
+ s (~4\,750m). Big Alpine GC day. Approx. Melbourne time: start 9pm Wed 14 
+ Jul\, winner finishes ~1:20am Thu 15 Jul – estimated from typical stage 
+ timings\; official times are published closer to the race. Source: Tour de
+  France 2027 route (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-12@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270715T112000Z
+DTEND:20270715T152000Z
+SUMMARY:Tour de France 🏆 – Stage 12: Chambéry → Valence 🏁 ★★
+ ☆☆☆
+LOCATION:Chambéry → Valence
+DESCRIPTION:Flat / sprint stage\, 162km. Importance: ★★☆☆☆ (2/5 e
+ xpected GC/race significance). Rhône Valley – sprint stage with crosswi
+ nd risk. Approx. Melbourne time: start 9:20pm Thu 15 Jul\, winner finishes
+  ~1:20am Fri 16 Jul – estimated from typical stage timings\; official ti
+ mes are published closer to the race. Source: Tour de France 2027 route (p
+ resented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-13@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270716T112000Z
+DTEND:20270716T152000Z
+SUMMARY:Tour de France 🏆 – Stage 13: Aubenas → Montpellier 🏁 ★
+ ★☆☆☆
+LOCATION:Aubenas → Montpellier
+DESCRIPTION:Flat / sprint stage\, 164km. Importance: ★★☆☆☆ (2/5 e
+ xpected GC/race significance). Sprint stage\; Mistral/Tramontane could cau
+ se echelons. Approx. Melbourne time: start 9:20pm Fri 16 Jul\, winner fini
+ shes ~1:20am Sat 17 Jul – estimated from typical stage timings\; officia
+ l times are published closer to the race. Source: Tour de France 2027 rout
+ e (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-14@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270717T094000Z
+DTEND:20270717T152000Z
+SUMMARY:Tour de France 🏆 – Stage 14: Montpellier → Mende ⛰️ ★
+ ★★☆☆
+LOCATION:Montpellier → Mende
+DESCRIPTION:Mountain stage\, 199km. Importance: ★★★☆☆ (3/5 expect
+ ed GC/race significance). Col du Vent\, Cirque de Navacelles\, Col de la L
+ usette and the steep Côte de la Croix Neuve to Mende (~4\,300m) – punch
+ y GC finale. Approx. Melbourne time: start 7:40pm Sat 17 Jul\, winner fini
+ shes ~1:20am Sun 18 Jul – estimated from typical stage timings\; officia
+ l times are published closer to the race. Source: Tour de France 2027 rout
+ e (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-15@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270718T105500Z
+DTEND:20270718T152000Z
+SUMMARY:Tour de France 🏆 – Stage 15: Rodez → Albi 〰️ ★★☆
+ ☆☆
+LOCATION:Rodez → Albi
+DESCRIPTION:Hilly stage\, 169km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Eight categorised climbs – breakaway day. Approx.
+  Melbourne time: start 8:55pm Sun 18 Jul\, winner finishes ~1:20am Mon 19 
+ Jul – estimated from typical stage timings\; official times are publishe
+ d closer to the race. Source: Tour de France 2027 route (presented 22 Oct 
+ 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-16@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270720T110000Z
+DTEND:20270720T153000Z
+SUMMARY:Tour de France 🏆 – Stage 16: Toulouse → Toulouse ⏱️ ★
+ ★★★☆
+LOCATION:Toulouse → Toulouse
+DESCRIPTION:Individual time trial\, 33km. Importance: ★★★★☆ (4/5 
+ expected GC/race significance). Second time trial incl. the Côte de Pech-
+ David (800m at 12.4%\, ramps near 20%) – important GC time gaps. Approx.
+  Melbourne time: start 9pm Tue 20 Jul\, winner finishes ~1:30am Wed 21 Jul
+  (time trial: first rider off to expected winning ride) – estimated from
+  typical stage timings\; official times are published closer to the race. 
+ Source: Tour de France 2027 route (presented 22 Oct 2026) via procyclinguk
+ .com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-17@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270721T105000Z
+DTEND:20270721T152000Z
+SUMMARY:Tour de France 🏆 – Stage 17: Muret → Pau 🏁 ★☆☆☆
+ ☆
+LOCATION:Muret → Pau
+DESCRIPTION:Flat / sprint stage\, 186km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Likely sprint before the Pyrenees. Approx. 
+ Melbourne time: start 8:50pm Wed 21 Jul\, winner finishes ~1:20am Thu 22 J
+ ul – estimated from typical stage timings\; official times are published
+  closer to the race. Source: Tour de France 2027 route (presented 22 Oct 2
+ 026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-18@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270722T102000Z
+DTEND:20270722T152000Z
+SUMMARY:Tour de France 🏆 – Stage 18: Pau → Saint-Lary-Soulan (Col du
+  Portet) ⛰️ ★★★★★
+LOCATION:Pau → Saint-Lary-Soulan (Col du Portet)
+DESCRIPTION:Mountain stage\, 174km. Importance: ★★★★★ (5/5 expect
+ ed GC/race significance). QUEEN STAGE: Soulor\, Tourmalet from Luz-Saint-S
+ auveur\, Hourquette d'Ancizan\, then the Col du Portet summit finish (16km
+  at 8.7%\, 2\,215m\; ~5\,400m climbing). Likely decisive. Approx. Melbourn
+ e time: start 8:20pm Thu 22 Jul\, winner finishes ~1:20am Fri 23 Jul – e
+ stimated from typical stage timings\; official times are published closer 
+ to the race. Source: Tour de France 2027 route (presented 22 Oct 2026) via
+  procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-19@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270723T104500Z
+DTEND:20270723T152000Z
+SUMMARY:Tour de France 🏆 – Stage 19: Hasparren → Laruns ⛰️ ★
+ ★★★☆
+LOCATION:Hasparren → Laruns
+DESCRIPTION:Mountain stage\, 160km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). Burdincurutcheta (8.7km at 9.3%)\, Bagargui\, So
+ udet and Marie Blanque before descending to Laruns (~4\,300m) – last mou
+ ntain stage\, ambush potential. Approx. Melbourne time: start 8:45pm Fri 2
+ 3 Jul\, winner finishes ~1:20am Sat 24 Jul – estimated from typical stag
+ e timings\; official times are published closer to the race. Source: Tour 
+ de France 2027 route (presented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-20@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270724T103500Z
+DTEND:20270724T152000Z
+SUMMARY:Tour de France 🏆 – Stage 20: Maubourguet → Libourne 🏁 ★
+ ☆☆☆☆
+LOCATION:Maubourguet → Libourne
+DESCRIPTION:Flat / sprint stage\, 198km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Rolling roads\, long straight finish – sp
+ rint. Approx. Melbourne time: start 8:35pm Sat 24 Jul\, winner finishes ~1
+ :20am Sun 25 Jul – estimated from typical stage timings\; official times
+  are published closer to the race. Source: Tour de France 2027 route (pres
+ ented 22 Oct 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027-stage-21@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270725T140000Z
+DTEND:20270725T164500Z
+SUMMARY:Tour de France 🏆 – Stage 21: Saint-Quentin-en-Yvelines → Par
+ is (Champs-Élysées) 🏁 ★★★☆☆
+LOCATION:Saint-Quentin-en-Yvelines → Paris (Champs-Élysées)
+DESCRIPTION:Flat / sprint stage\, 116km. Importance: ★★★☆☆ (3/5 e
+ xpected GC/race significance). Final stage with the Rue Lepic/Montmartre c
+ limb before the Champs-Élysées – attackers vs sprinters. Approx. Melbo
+ urne time: start 12am Mon 26 Jul\, winner finishes ~2:45am Mon 26 Jul – 
+ estimated from typical stage timings\; official times are published closer
+  to the race. Source: Tour de France 2027 route (presented 22 Oct 2026) vi
+ a procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-1@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270508T104000Z
+DTEND:20270508T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 1: Trieste → Trieste 〰️ ★★
+ ★☆☆
+LOCATION:Trieste → Trieste
+DESCRIPTION:Hilly stage\, 172km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Opening day with three climbs in the final 40km –
+  first maglia rosa for a puncheur. Approx. Melbourne time: start 8:40pm Sa
+ t 8 May\, winner finishes ~1:10am Sun 9 May – estimated from typical sta
+ ge timings\; official times are published closer to the race. Source: Giro
+  d'Italia 2027 route (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-2@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270509T105000Z
+DTEND:20270509T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 2: Ljubljana → Koper 〰️ ★★
+ ☆☆☆
+LOCATION:Ljubljana → Koper
+DESCRIPTION:Hilly stage\, 166km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Rolling stage from Slovenia to the coast. Approx. M
+ elbourne time: start 8:50pm Sun 9 May\, winner finishes ~1:10am Mon 10 May
+  – estimated from typical stage timings\; official times are published c
+ loser to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026)
+  via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-3@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270510T105500Z
+DTEND:20270510T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 3: Cervignano del Friuli → Possagno 
+ 〰️ ★★☆☆☆
+LOCATION:Cervignano del Friuli → Possagno
+DESCRIPTION:Hilly stage\, 163km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Rising finish at Possagno. Approx. Melbourne time: 
+ start 8:55pm Mon 10 May\, winner finishes ~1:10am Tue 11 May – estimated
+  from typical stage timings\; official times are published closer to the r
+ ace. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) via procyclin
+ guk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-4@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270511T112500Z
+DTEND:20270511T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 4: Argenta → Misano Adriatico 🏁 
+ ★☆☆☆☆
+LOCATION:Argenta → Misano Adriatico
+DESCRIPTION:Flat / sprint stage\, 151km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Sprint finish on the Misano motor circuit. 
+ Approx. Melbourne time: start 9:25pm Tue 11 May\, winner finishes ~1:10am 
+ Wed 12 May – estimated from typical stage timings\; official times are p
+ ublished closer to the race. Source: Giro d'Italia 2027 route (presented 3
+  Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-5@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270512T110500Z
+DTEND:20270512T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 5: Filottrano → Sarnano-Sassotetto 
+ ⛰️ ★★★★☆
+LOCATION:Filottrano → Sarnano-Sassotetto
+DESCRIPTION:Mountain stage\, 139km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). First summit finish: Sassotetto (~13km at 7.4%\,
+  ~3\,300m) – early GC test. Approx. Melbourne time: start 9:05pm Wed 12 
+ May\, winner finishes ~1:10am Thu 13 May – estimated from typical stage 
+ timings\; official times are published closer to the race. Source: Giro d'
+ Italia 2027 route (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-6@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270513T111500Z
+DTEND:20270513T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 6: Alba Adriatica → Lanciano 〰️ 
+ ★★☆☆☆
+LOCATION:Alba Adriatica → Lanciano
+DESCRIPTION:Hilly stage\, 148km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Undulating\, punchy finish into Lanciano. Approx. M
+ elbourne time: start 9:15pm Thu 13 May\, winner finishes ~1:10am Fri 14 Ma
+ y – estimated from typical stage timings\; official times are published 
+ closer to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026
+ ) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-7@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270514T113000Z
+DTEND:20270514T151500Z
+SUMMARY:Giro d'Italia 🏆 – Stage 7: Sulmona → Campo di Giove ⏱️ 
+ ★★★★☆
+LOCATION:Sulmona → Campo di Giove
+DESCRIPTION:Individual time trial\, 19.6km. Importance: ★★★★☆ (4/
+ 5 expected GC/race significance). Uphill time trial (~12.5km at 4.4% to fi
+ nish) – suits all-rounders\; real GC gaps. Approx. Melbourne time: start
+  9:30pm Fri 14 May\, winner finishes ~1:15am Sat 15 May (time trial: first
+  rider off to expected winning ride) – estimated from typical stage timi
+ ngs\; official times are published closer to the race. Source: Giro d'Ital
+ ia 2027 route (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-8@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270515T093000Z
+DTEND:20270515T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 8: Trasacco → Naples 〰️ ★★
+ ☆☆☆
+LOCATION:Trasacco → Naples
+DESCRIPTION:Hilly stage\, 219km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). Long day with short climbs on the approach to Naple
+ s – tough finale for sprinters. Approx. Melbourne time: start 7:30pm Sat
+  15 May\, winner finishes ~1:10am Sun 16 May – estimated from typical st
+ age timings\; official times are published closer to the race. Source: Gir
+ o d'Italia 2027 route (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-9@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270516T100000Z
+DTEND:20270516T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 9: Itri → Subiaco-Monte Livata ⛰
+ ️ ★★★★☆
+LOCATION:Itri → Subiaco-Monte Livata
+DESCRIPTION:Mountain stage\, 180km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). Summit finish on Monte Livata (~13.9km at 6.9%) 
+ before the first rest day. Approx. Melbourne time: start 8pm Sun 16 May\, 
+ winner finishes ~1:10am Mon 17 May – estimated from typical stage timing
+ s\; official times are published closer to the race. Source: Giro d'Italia
+  2027 route (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-10@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270518T093500Z
+DTEND:20270518T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 10: Palombara Sabina → Norcia 〰️
+  ★★★☆☆
+LOCATION:Palombara Sabina → Norcia
+DESCRIPTION:Hilly stage\, 218km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Long\, repeated climbs (~3\,600m) – breakaway or 
+ GC ambush. Approx. Melbourne time: start 7:35pm Tue 18 May\, winner finish
+ es ~1:10am Wed 19 May – estimated from typical stage timings\; official 
+ times are published closer to the race. Source: Giro d'Italia 2027 route (
+ presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-11@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270519T093000Z
+DTEND:20270519T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 11: Gualdo Tadino → Scarperia (Mugel
+ lo) 〰️ ★☆☆☆☆
+LOCATION:Gualdo Tadino → Scarperia (Mugello)
+DESCRIPTION:Hilly stage\, 220km. Importance: ★☆☆☆☆ (1/5 expected 
+ GC/race significance). Finish on the Mugello circuit – sprint chance. Ap
+ prox. Melbourne time: start 7:30pm Wed 19 May\, winner finishes ~1:10am Th
+ u 20 May – estimated from typical stage timings\; official times are pub
+ lished closer to the race. Source: Giro d'Italia 2027 route (presented 3 N
+ ov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-12@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270520T104000Z
+DTEND:20270520T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 12: Montecatini Terme → Zeri (Passo 
+ dei Due Santi) 〰️ ★★★☆☆
+LOCATION:Montecatini Terme → Zeri (Passo dei Due Santi)
+DESCRIPTION:Hilly stage\, 173km. Importance: ★★★☆☆ (3/5 expected 
+ GC/race significance). Uphill finish at Passo dei Due Santi. Approx. Melbo
+ urne time: start 8:40pm Thu 20 May\, winner finishes ~1:10am Fri 21 May 
+ – estimated from typical stage timings\; official times are published cl
+ oser to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) 
+ via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-13@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270521T105500Z
+DTEND:20270521T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 13: Borgo Val di Taro → Reggio Emili
+ a 🏁 ★☆☆☆☆
+LOCATION:Borgo Val di Taro → Reggio Emilia
+DESCRIPTION:Flat / sprint stage\, 176km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Sprint stage. Approx. Melbourne time: start
+  8:55pm Fri 21 May\, winner finishes ~1:10am Sat 22 May – estimated from
+  typical stage timings\; official times are published closer to the race. 
+ Source: Giro d'Italia 2027 route (presented 3 Nov 2026) via procyclinguk.c
+ om
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-14@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270522T095000Z
+DTEND:20270522T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 14: Cantù → Piani di Bobbio / Valto
+ rta ⛰️ ★★★★☆
+LOCATION:Cantù → Piani di Bobbio / Valtorta
+DESCRIPTION:Mountain stage\, 187km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). Ghisallo\, Culmine di San Pietro\, Miragolo San 
+ Salvatore\, Alino then summit finish (~4\,900m). Big GC day. Approx. Melbo
+ urne time: start 7:50pm Sat 22 May\, winner finishes ~1:10am Sun 23 May 
+ – estimated from typical stage timings\; official times are published cl
+ oser to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) 
+ via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-15@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270523T113000Z
+DTEND:20270523T151500Z
+SUMMARY:Giro d'Italia 🏆 – Stage 15: Monza (Autodromo) → Milan ⏱️
+  ★★★★☆
+LOCATION:Monza (Autodromo) → Milan
+DESCRIPTION:Individual time trial\, 37.3km. Importance: ★★★★☆ (4/
+ 5 expected GC/race significance). Flat 37km time trial – major GC time g
+ aps before the second rest day. Approx. Melbourne time: start 9:30pm Sun 2
+ 3 May\, winner finishes ~1:15am Mon 24 May (time trial: first rider off to
+  expected winning ride) – estimated from typical stage timings\; officia
+ l times are published closer to the race. Source: Giro d'Italia 2027 route
+  (presented 3 Nov 2026) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-16@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270525T094000Z
+DTEND:20270525T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 16: Sondrio → Aprica ⛰️ ★★
+ ★★★
+LOCATION:Sondrio → Aprica
+DESCRIPTION:Mountain stage\, 192km. Importance: ★★★★★ (5/5 expect
+ ed GC/race significance). QUEEN STAGE: Mortirolo\, Passo Gavia (Cima Coppi
+ )\, second Mortirolo\, then Aprica (~5\,700m). Likely decisive. Approx. Me
+ lbourne time: start 7:40pm Tue 25 May\, winner finishes ~1:10am Wed 26 May
+  – estimated from typical stage timings\; official times are published c
+ loser to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026)
+  via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-17@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270526T103000Z
+DTEND:20270526T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 17: Chiari → Vo' 🏁 ★☆☆☆
+ ☆
+LOCATION:Chiari → Vo'
+DESCRIPTION:Flat / sprint stage\, 194km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Rolling – sprint chance. Approx. Melbourn
+ e time: start 8:30pm Wed 26 May\, winner finishes ~1:10am Thu 27 May – e
+ stimated from typical stage timings\; official times are published closer 
+ to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) via p
+ rocyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-18@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270527T104500Z
+DTEND:20270527T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 18: Rovereto → Madonna di Campiglio 
+ ⛰️ ★★★★☆
+LOCATION:Rovereto → Madonna di Campiglio
+DESCRIPTION:Mountain stage\, 154km. Importance: ★★★★☆ (4/5 expect
+ ed GC/race significance). Summit finish at Madonna di Campiglio. Approx. M
+ elbourne time: start 8:45pm Thu 27 May\, winner finishes ~1:10am Fri 28 Ma
+ y – estimated from typical stage timings\; official times are published 
+ closer to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026
+ ) via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-19@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270528T100000Z
+DTEND:20270528T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 19: Rovereto → Sacile 〰️ ★★
+ ☆☆☆
+LOCATION:Rovereto → Sacile
+DESCRIPTION:Hilly stage\, 199km. Importance: ★★☆☆☆ (2/5 expected 
+ GC/race significance). ~3\,000m of climbing – breakaway day. Approx. Mel
+ bourne time: start 8pm Fri 28 May\, winner finishes ~1:10am Sat 29 May –
+  estimated from typical stage timings\; official times are published close
+ r to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) via
+  procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-20@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270529T100000Z
+DTEND:20270529T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 20: Pordenone → Monte Zoncolan ⛰
+ ️ ★★★★★
+LOCATION:Pordenone → Monte Zoncolan
+DESCRIPTION:Mountain stage\, 180km. Importance: ★★★★★ (5/5 expect
+ ed GC/race significance). Final summit finish on Monte Zoncolan from Ovaro
+  (~10km at ~12%) – last chance to win the Giro. Approx. Melbourne time: 
+ start 8pm Sat 29 May\, winner finishes ~1:10am Sun 30 May – estimated fr
+ om typical stage timings\; official times are published closer to the race
+ . Source: Giro d'Italia 2027 route (presented 3 Nov 2026) via procyclinguk
+ .com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027-stage-21@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270530T115500Z
+DTEND:20270530T151000Z
+SUMMARY:Giro d'Italia 🏆 – Stage 21: Rome → Rome 🏁 ★☆☆☆☆
+LOCATION:Rome → Rome
+DESCRIPTION:Flat / sprint stage\, 131km. Importance: ★☆☆☆☆ (1/5 e
+ xpected GC/race significance). Final circuit sprint in Rome. Approx. Melbo
+ urne time: start 9:55pm Sun 30 May\, winner finishes ~1:10am Mon 31 May 
+ – estimated from typical stage timings\; official times are published cl
+ oser to the race. Source: Giro d'Italia 2027 route (presented 3 Nov 2026) 
+ via procyclinguk.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-1@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270119T001000Z
+DTEND:20270119T042500Z
+SUMMARY:Tour Down Under – Stage 1: Henley Beach → Gumeracha 〰️ ★
+ ★★☆☆
+LOCATION:Henley Beach → Gumeracha
+DESCRIPTION:Hilly stage\, 164.9km. Importance: ★★★☆☆ (3/5 expecte
+ d GC/race significance). Three ascents of Checker Hill before the finish 
+ – favours all-rounders\, early GC sort-out. Approx. Melbourne time: star
+ t 11:10am Tue 19 Jan\, winner finishes ~3:25pm Tue 19 Jan – estimated fr
+ om typical stage timings\; official times are published closer to the race
+ . Source: tourdownunder.com.au (men's stages start 10:40am ACDT)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-2@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270120T001000Z
+DTEND:20270120T034000Z
+SUMMARY:Tour Down Under – Stage 2: Angaston → Angaston 🏁 ★★☆
+ ☆☆
+LOCATION:Angaston → Angaston
+DESCRIPTION:Flat / sprint stage\, 145.6km. Importance: ★★☆☆☆ (2/5
+  expected GC/race significance). Three laps of a Barossa loop with a 5km g
+ radual uphill finish – sprinters. Approx. Melbourne time: start 11:10am 
+ Wed 20 Jan\, winner finishes ~2:40pm Wed 20 Jan – estimated from typical
+  stage timings\; official times are published closer to the race. Source: 
+ tourdownunder.com.au (men's stages start 10:40am ACDT)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-3@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270121T001000Z
+DTEND:20270121T042500Z
+SUMMARY:Tour Down Under – Stage 3: Lobethal → Campbelltown 〰️ ★
+ ★★★☆
+LOCATION:Lobethal → Campbelltown
+DESCRIPTION:Hilly stage\, 166.2km. Importance: ★★★★☆ (4/5 expecte
+ d GC/race significance). Two laps around Mount Lofty and a double ascent o
+ f the Corkscrew – key GC stage. Approx. Melbourne time: start 11:10am Th
+ u 21 Jan\, winner finishes ~3:25pm Thu 21 Jan – estimated from typical s
+ tage timings\; official times are published closer to the race. Source: to
+ urdownunder.com.au (men's stages start 10:40am ACDT)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-4@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270122T001000Z
+DTEND:20270122T035500Z
+SUMMARY:Tour Down Under – Stage 4: Glenelg → Victor Harbor 〰️ ★
+ ★☆☆☆
+LOCATION:Glenelg → Victor Harbor
+DESCRIPTION:Hilly stage\, 144.7km. Importance: ★★☆☆☆ (2/5 expecte
+ d GC/race significance). Chandlers Hill\, McLaren Vale and Nettle Hill bef
+ ore a finish on The Esplanade – attacks or reduced sprint. Approx. Melbo
+ urne time: start 11:10am Fri 22 Jan\, winner finishes ~2:55pm Fri 22 Jan 
+ – estimated from typical stage timings\; official times are published cl
+ oser to the race. Source: tourdownunder.com.au (men's stages start 10:40am
+  ACDT)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-5@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270123T001000Z
+DTEND:20270123T033000Z
+SUMMARY:Tour Down Under – Stage 5: Christies Beach → Willunga Hill ⛰
+ ️ ★★★★★
+LOCATION:Christies Beach → Willunga Hill
+DESCRIPTION:Mountain stage\, 116.4km. Importance: ★★★★★ (5/5 expe
+ cted GC/race significance). New Coxs Hill Road climb\, then two ascents of
+  Willunga Hill to finish – the traditional decisive day. Approx. Melbour
+ ne time: start 11:10am Sat 23 Jan\, winner finishes ~2:30pm Sat 23 Jan –
+  estimated from typical stage timings\; official times are published close
+ r to the race. Source: tourdownunder.com.au (men's stages start 10:40am AC
+ DT)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027-stage-6@mens-wt
+DTSTAMP:20261217T011606Z
+DTSTART:20270124T001000Z
+DTEND:20270124T034000Z
+SUMMARY:Tour Down Under – Stage 6: Norwood → Stirling 〰️ ★★★
+ ★☆
+LOCATION:Norwood → Stirling
+DESCRIPTION:Hilly stage\, 136.2km. Importance: ★★★★☆ (4/5 expecte
+ d GC/race significance). Norton Summit\, Ashton and Checker Hill\, finishi
+ ng with a lap of Stirling – final GC shake-up. Approx. Melbourne time: s
+ tart 11:10am Sun 24 Jan\, winner finishes ~2:40pm Sun 24 Jan – estimated
+  from typical stage timings\; official times are published closer to the r
+ ace. Source: tourdownunder.com.au (men's stages start 10:40am ACDT)
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

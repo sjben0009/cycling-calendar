@@ -9,64 +9,56 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cx-cx-world-cup-antwerp-mvdp-v-wva-20261219@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261219T140000Z
 DTEND:20261219T150500Z
-SUMMARY:CX World Cup Antwerp ⭐ MVDP v WVA
+SUMMARY:CX World Cup Antwerp
 LOCATION:Antwerp\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Michael Vanthourenh
  out\, Tibor Del Grosso. Approx. Melbourne time: start 1am Sun 20 Dec\, win
  ner finishes ~2:05am Sun 20 Dec (estimated from typical start times and pr
  evious editions – check closer to the day). Cyclocross World Cup round 4
- . Season debut for both Van der Poel and Van Aert – first head-to-head o
- f the winter. Del Grosso also racing. World Cup rounds are on Stan Sport i
- n Australia. Elite men usually start mid-afternoon local time = roughly 1a
- m Melbourne time the following morning (check times closer to the day). So
- urce: UCI CX calendar\, team announcements and cycling press (Dec 2026).
+ . World Cup rounds are on Stan Sport in Australia. Source: UCI CX calendar
+ \, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-koksijde-mvdp-v-wva-20261220@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261220T140000Z
 DTEND:20261220T150500Z
-SUMMARY:CX World Cup Koksijde ⭐ MVDP v WVA
+SUMMARY:CX World Cup Koksijde
 LOCATION:Koksijde\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Michael Vanthourenh
  out\, Tibor Del Grosso. Approx. Melbourne time: start 1am Mon 21 Dec\, win
  ner finishes ~2:05am Mon 21 Dec (estimated from typical start times and pr
  evious editions – check closer to the day). Cyclocross World Cup round 5
-  – the famous sand dunes course. Van der Poel and Van Aert both racing. 
- World Cup rounds are on Stan Sport in Australia. Elite men usually start m
- id-afternoon local time = roughly 1am Melbourne time the following morning
-  (check times closer to the day). Source: UCI CX calendar\, team announcem
- ents and cycling press (Dec 2026).
+  – the famous sand dunes course. World Cup rounds are on Stan Sport in A
+ ustralia. Source: UCI CX calendar\, team announcements and cycling press (
+ Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-gavere-mvdp-v-wva-20261226@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150500Z
-SUMMARY:CX World Cup Gavere ⭐ MVDP v WVA
+SUMMARY:CX World Cup Gavere
 LOCATION:Gavere\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Michael Vanthourenh
  out\, Tibor Del Grosso. Approx. Melbourne time: start 1am Sun 27 Dec\, win
  ner finishes ~2:05am Sun 27 Dec (estimated from typical start times and pr
  evious editions – check closer to the day). Cyclocross World Cup round 6
-  (Boxing Day). Van der Poel and Van Aert both racing. World Cup rounds are
-  on Stan Sport in Australia. Elite men usually start mid-afternoon local t
- ime = roughly 1am Melbourne time the following morning (check times closer
-  to the day). Source: UCI CX calendar\, team announcements and cycling pre
- ss (Dec 2026).
+  (Boxing Day). World Cup rounds are on Stan Sport in Australia. Source: UC
+ I CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-namur-20261227@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261227T140000Z
 DTEND:20261227T150500Z
 SUMMARY:CX World Cup Namur
@@ -76,16 +68,13 @@ DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ge\, Joran Wyseure. Approx. Melbourne time: start 1am Mon 28 Dec\, winner 
  finishes ~2:05am Mon 28 Dec (estimated from typical start times and previo
  us editions – check closer to the day). Cyclocross World Cup round 7 –
-  steep citadel course. Neither Van der Poel nor Van Aert scheduled. World 
- Cup rounds are on Stan Sport in Australia. Elite men usually start mid-aft
- ernoon local time = roughly 1am Melbourne time the following morning (chec
- k times closer to the day). Source: UCI CX calendar\, team announcements a
- nd cycling press (Dec 2026).
+  steep citadel course. World Cup rounds are on Stan Sport in Australia. So
+ urce: UCI CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-besanon-20261229@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261229T140000Z
 DTEND:20261229T150500Z
 SUMMARY:CX World Cup Besançon
@@ -94,90 +83,77 @@ DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Thibau Nys\, Michael Vanthourenhout\, Tibor Del Grosso\, Emiel Verstryn
  ge\, Joran Wyseure. Approx. Melbourne time: start 1am Wed 30 Dec\, winner 
  finishes ~2:05am Wed 30 Dec (estimated from typical start times and previo
- us editions – check closer to the day). Cyclocross World Cup round 8. Ne
- ither Van der Poel nor Van Aert scheduled. World Cup rounds are on Stan Sp
- ort in Australia. Elite men usually start mid-afternoon local time = rough
- ly 1am Melbourne time the following morning (check times closer to the day
- ). Source: UCI CX calendar\, team announcements and cycling press (Dec 202
- 6).
+ us editions – check closer to the day). Cyclocross World Cup round 8. Wo
+ rld Cup rounds are on Stan Sport in Australia. Source: UCI CX calendar\, t
+ eam announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-superprestige-diegem-night-race-wva-20261230@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20261230T194500Z
 DTEND:20261230T205000Z
-SUMMARY:CX Superprestige Diegem (night race) – WVA
+SUMMARY:CX Superprestige Diegem (night race)
 LOCATION:Diegem\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Wout van Aert\, Thibau Nys\, Michael Vanthourenhout\, Emiel Verstrynge\
  , Eli Iserbyt. Approx. Melbourne time: start 6:45am Thu 31 Dec\, winner fi
  nishes ~7:50am Thu 31 Dec (estimated from typical start times and previous
   editions – check closer to the day). Superprestige night race under flo
- odlights. Van Aert racing (no Van der Poel). Not a World Cup – may not b
- e on Stan. Elite men race in the evening local time = early morning Melbou
- rne time the next day. Source: UCI CX calendar\, team announcements and cy
- cling press (Dec 2026).
+ odlights. Not a World Cup – may not be on Stan. Source: UCI CX calendar\
+ , team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-x2o-trophy-baal-gp-sven-nys-wva-20270101@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270101T140000Z
 DTEND:20270101T150500Z
-SUMMARY:CX X2O Trophy Baal (GP Sven Nys) – WVA
+SUMMARY:CX X2O Trophy Baal (GP Sven Nys)
 LOCATION:Baal\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Thibau Nys\, Wout van Aert\, Michael Vanthourenhout\, Emiel Verstrynge\
  , Joran Wyseure. Approx. Melbourne time: start 1am Sat 2 Jan\, winner fini
  shes ~2:05am Sat 2 Jan (estimated from typical start times and previous ed
- itions – check closer to the day). New Year's Day classic. Van Aert raci
- ng (no Van der Poel). Not a World Cup – may not be on Stan. Elite men us
- ually start mid-afternoon local time = roughly 1am Melbourne time the foll
- owing morning (check times closer to the day). Source: UCI CX calendar\, t
- eam announcements and cycling press (Dec 2026).
+ itions – check closer to the day). New Year's Day classic. Not a World C
+ up – may not be on Stan. Source: UCI CX calendar\, team announcements an
+ d cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-zonhoven-mvdp-v-wva-20270103@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270103T140000Z
 DTEND:20270103T150500Z
-SUMMARY:CX World Cup Zonhoven ⭐ MVDP v WVA
+SUMMARY:CX World Cup Zonhoven
 LOCATION:Zonhoven\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Michael Vanthourenh
  out\, Tibor Del Grosso. Approx. Melbourne time: start 1am Mon 4 Jan\, winn
  er finishes ~2:05am Mon 4 Jan (estimated from typical start times and prev
  ious editions – check closer to the day). Cyclocross World Cup round 9 
- – the sand pit. Van der Poel and Van Aert both racing. World Cup rounds 
- are on Stan Sport in Australia. Elite men usually start mid-afternoon loca
- l time = roughly 1am Melbourne time the following morning (check times clo
- ser to the day). Source: UCI CX calendar\, team announcements and cycling 
- press (Dec 2026).
+ – the sand pit. World Cup rounds are on Stan Sport in Australia. Source:
+  UCI CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-belgian-national-champs-wva-20270110@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270110T140000Z
 DTEND:20270110T150500Z
-SUMMARY:CX Belgian National Champs – WVA
+SUMMARY:CX Belgian National Champs
 LOCATION:Bilzen\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Thibau Nys\, Wout van Aert\, Michael Vanthourenhout\, Emiel Verstrynge\
  , Joran Wyseure. Approx. Melbourne time: start 1am Mon 11 Jan\, winner fin
  ishes ~2:05am Mon 11 Jan (estimated from typical start times and previous 
- editions – check closer to the day). Belgian cyclocross championships. V
- an Aert racing for the first time since 2022. Elite men usually start mid-
- afternoon local time = roughly 1am Melbourne time the following morning (c
- heck times closer to the day). Source: UCI CX calendar\, team announcement
- s and cycling press (Dec 2026).
+ editions – check closer to the day). Belgian cyclocross championships. S
+ ource: UCI CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-benidorm-20270117@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270117T140000Z
 DTEND:20270117T150500Z
 SUMMARY:CX World Cup Benidorm
@@ -186,69 +162,57 @@ DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Thibau Nys\, Michael Vanthourenhout\, Tibor Del Grosso\, Emiel Verstryn
  ge\, Joran Wyseure. Approx. Melbourne time: start 1am Mon 18 Jan\, winner 
  finishes ~2:05am Mon 18 Jan (estimated from typical start times and previo
- us editions – check closer to the day). Cyclocross World Cup round 10. N
- either Van der Poel nor Van Aert scheduled. World Cup rounds are on Stan S
- port in Australia. Elite men usually start mid-afternoon local time = roug
- hly 1am Melbourne time the following morning (check times closer to the da
- y). Source: UCI CX calendar\, team announcements and cycling press (Dec 20
- 26).
+ us editions – check closer to the day). Cyclocross World Cup round 10. W
+ orld Cup rounds are on Stan Sport in Australia. Source: UCI CX calendar\, 
+ team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-hamme-mvdp-tbc-v-wva-20270123@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270123T140000Z
 DTEND:20270123T150500Z
-SUMMARY:CX World Cup Hamme ⭐ MVDP (TBC) v WVA
+SUMMARY:CX World Cup Hamme
 LOCATION:Hamme\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Michael Vanthourenh
  out\, Tibor Del Grosso. Approx. Melbourne time: start 1am Sun 24 Jan\, win
  ner finishes ~2:05am Sun 24 Jan (estimated from typical start times and pr
  evious editions – check closer to the day). Cyclocross World Cup round 1
- 1. Van Aert racing\; Van der Poel listed but TBC. World Cup rounds are on 
- Stan Sport in Australia. Elite men usually start mid-afternoon local time 
- = roughly 1am Melbourne time the following morning (check times closer to 
- the day). Source: UCI CX calendar\, team announcements and cycling press (
- Dec 2026).
+ 1. World Cup rounds are on Stan Sport in Australia. Source: UCI CX calenda
+ r\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-hoogerheide-mvdp-20270124@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270124T140000Z
 DTEND:20270124T150500Z
-SUMMARY:CX World Cup Hoogerheide ⭐ MVDP
+SUMMARY:CX World Cup Hoogerheide
 LOCATION:Hoogerheide\, Netherlands
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Tibor Del Grosso\, Michael Vanthour
  enhout\, Joris Nieuwenhuis. Approx. Melbourne time: start 1am Mon 25 Jan\,
   winner finishes ~2:05am Mon 25 Jan (estimated from typical start times an
  d previous editions – check closer to the day). Cyclocross World Cup fin
- al round – Van der Poel's home race. Van Aert not scheduled. World Cup r
- ounds are on Stan Sport in Australia. Elite men usually start mid-afternoo
- n local time = roughly 1am Melbourne time the following morning (check tim
- es closer to the day). Source: UCI CX calendar\, team announcements and cy
- cling press (Dec 2026).
+ al round. World Cup rounds are on Stan Sport in Australia. Source: UCI CX 
+ calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-championships-men-s-elite-mvdp-v-wva-20270131@mens-wt
-DTSTAMP:20261217T011113Z
+DTSTAMP:20261217T014941Z
 DTSTART:20270131T140000Z
 DTEND:20270131T150500Z
-SUMMARY:CX World Championships – Men's Elite 🏆 ⭐ MVDP v WVA
+SUMMARY:CX World Championships – Men's Elite 🏆
 LOCATION:Ostend\, Belgium
 DESCRIPTION:Top 5 favourites (early picks – start lists not yet confirmed
  ): Mathieu van der Poel\, Thibau Nys\, Wout van Aert\, Tibor Del Grosso\, 
  Michael Vanthourenhout. Approx. Melbourne time: start 1am Mon 1 Feb\, winn
  er finishes ~2:05am Mon 1 Feb (estimated from typical start times and prev
  ious editions – check closer to the day). Cyclocross Worlds on the Belgi
- an coast. Van der Poel goes for a record-extending 9th title (his first ch
- ild is due in January)\; Van Aert racing at home subject to Belgian select
- ion. Elite men usually start mid-afternoon local time = roughly 1am Melbou
- rne time the following morning (check times closer to the day). Source: UC
- I CX calendar\, team announcements and cycling press (Dec 2026).
+ an coast. Source: UCI CX calendar\, team announcements and cycling press (
+ Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

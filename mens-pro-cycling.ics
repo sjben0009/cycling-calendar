@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Claude//Mens Pro Cycling//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Men's Pro Cycling
+X-WR-CALNAME:Sport
 X-WR-TIMEZONE:Australia/Melbourne
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -2135,6 +2135,1316 @@ DESCRIPTION:DATE NOT CONFIRMED – estimated from the recent Mon–Fri slot
   bicyclenetwork.com.au (2027 dates and route not yet announced)
 URL:https://bicyclenetwork.com.au/rides-and-events/great-victorian-bike-rid
  e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20261219-liverpool-tottenham@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261219T173000Z
+DTEND:20261219T192500Z
+SUMMARY:Liverpool v Tottenham (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 4:30am Sun 20 Dec. Premier League. Kick-off 5:3
+ 0pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20261226-hull-city-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261226T173000Z
+DTEND:20261226T192500Z
+SUMMARY:Hull City v Liverpool (EPL)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Melbourne time: 4:30am Sun 27 Dec. Premier League. Kick-off 5:3
+ 0pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20261230-aston-villa-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261230T201500Z
+DTEND:20261230T221000Z
+SUMMARY:Aston Villa v Liverpool (EPL)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:Melbourne time: 7:15am Thu 31 Dec. Premier League. Kick-off 8:1
+ 5pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270102-liverpool-coventry-city@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270102T150000Z
+DTEND:20270102T165500Z
+SUMMARY:Liverpool v Coventry City (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 2am Sun 3 Jan. Premier League. Kick-off 3pm loc
+ al. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270105-sunderland-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270105T201500Z
+DTEND:20270105T221000Z
+SUMMARY:Sunderland v Liverpool (EPL)
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:Melbourne time: 7:15am Wed 6 Jan. Premier League. Kick-off 8:15
+ pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270109-nottingham-forest-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270109T171500Z
+DTEND:20270109T191000Z
+SUMMARY:Nottingham Forest v Liverpool (FAC)
+LOCATION:City Ground\, Nottingham
+DESCRIPTION:Melbourne time: 4:15am Sun 10 Jan. FA Cup third round. Kick-off
+  5:15pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270116-liverpool-crystal-palace@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270116T150000Z
+DTEND:20270116T165500Z
+SUMMARY:Liverpool v Crystal Palace (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 2am Sun 17 Jan. Premier League. Kick-off 3pm lo
+ cal. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270119-inter-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270119T200000Z
+DTEND:20270119T215500Z
+SUMMARY:Inter v Liverpool (UCL)
+LOCATION:San Siro\, Milan
+DESCRIPTION:Melbourne time: 7am Wed 20 Jan. Champions League league phase. 
+ Kick-off 21:00 CET local. Source: Liverpool FC / Premier League / UEFA fix
+ tures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270124-manchester-united-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270124T163000Z
+DTEND:20270124T182500Z
+SUMMARY:Manchester United v Liverpool (EPL)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:Melbourne time: 3:30am Mon 25 Jan. Premier League. Kick-off 4:3
+ 0pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270127-liverpool-lens@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270127T200000Z
+DTEND:20270127T215500Z
+SUMMARY:Liverpool v Lens (UCL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 7am Thu 28 Jan. Champions League league phase. 
+ Kick-off 21:00 CET local. Source: Liverpool FC / Premier League / UEFA fix
+ tures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270130-liverpool-everton@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270130T123000Z
+DTEND:20270130T142500Z
+SUMMARY:Liverpool v Everton (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 11:30pm Sat 30 Jan. Premier League. Kick-off 12
+ :30pm local. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270206-arsenal-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270206T150000Z
+DTEND:20270206T165500Z
+SUMMARY:Arsenal v Liverpool (EPL)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:Melbourne time: 2am Sun 7 Feb. Premier League. Kick-off provisi
+ onal (3pm UK) – TV selections and final time TBC. Source: Liverpool FC /
+  Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270210-coventry-city-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270210T200000Z
+DTEND:20270210T215500Z
+SUMMARY:Coventry City v Liverpool (EPL)
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:Melbourne time: 7am Thu 11 Feb. Premier League. Kick-off provis
+ ional (8pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270220-liverpool-hull-city@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270220T150000Z
+DTEND:20270220T165500Z
+SUMMARY:Liverpool v Hull City (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 2am Sun 21 Feb. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270227-tottenham-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270227T150000Z
+DTEND:20270227T165500Z
+SUMMARY:Tottenham v Liverpool (EPL)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:Melbourne time: 2am Sun 28 Feb. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270303-liverpool-aston-villa@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270303T200000Z
+DTEND:20270303T215500Z
+SUMMARY:Liverpool v Aston Villa (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 7am Thu 4 Mar. Premier League. Kick-off provisi
+ onal (8pm UK) – TV selections and final time TBC. Source: Liverpool FC /
+  Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270313-liverpool-ipswich-town@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270313T150000Z
+DTEND:20270313T165500Z
+SUMMARY:Liverpool v Ipswich Town (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 2am Sun 14 Mar. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270320-fulham-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270320T150000Z
+DTEND:20270320T165500Z
+SUMMARY:Fulham v Liverpool (EPL)
+LOCATION:Craven Cottage\, London
+DESCRIPTION:Melbourne time: 2am Sun 21 Mar. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270410-liverpool-newcastle-united@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270410T140000Z
+DTEND:20270410T155500Z
+SUMMARY:Liverpool v Newcastle United (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 12am Sun 11 Apr. Premier League. Kick-off provi
+ sional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC
+  / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270417-nottingham-forest-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270417T140000Z
+DTEND:20270417T155500Z
+SUMMARY:Nottingham Forest v Liverpool (EPL)
+LOCATION:City Ground\, Nottingham
+DESCRIPTION:Melbourne time: 12am Sun 18 Apr. Premier League. Kick-off provi
+ sional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC
+  / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270424-leeds-united-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270424T140000Z
+DTEND:20270424T155500Z
+SUMMARY:Leeds United v Liverpool (EPL)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:Melbourne time: 12am Sun 25 Apr. Premier League. Kick-off provi
+ sional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC
+  / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270501-liverpool-chelsea@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270501T140000Z
+DTEND:20270501T155500Z
+SUMMARY:Liverpool v Chelsea (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 12am Sun 2 May. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270508-manchester-city-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270508T140000Z
+DTEND:20270508T155500Z
+SUMMARY:Manchester City v Liverpool (EPL)
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:Melbourne time: 12am Sun 9 May. Premier League. Kick-off provis
+ ional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC 
+ / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270515-liverpool-brentford@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270515T140000Z
+DTEND:20270515T155500Z
+SUMMARY:Liverpool v Brentford (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 12am Sun 16 May. Premier League. Kick-off provi
+ sional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC
+  / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270523-brighton-hove-albion-liverpool@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270523T140000Z
+DTEND:20270523T155500Z
+SUMMARY:Brighton & Hove Albion v Liverpool (EPL)
+LOCATION:American Express Stadium\, Brighton
+DESCRIPTION:Melbourne time: 12am Mon 24 May. Premier League. Kick-off provi
+ sional (3pm UK) – TV selections and final time TBC. Source: Liverpool FC
+  / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270530-liverpool-bournemouth@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270530T150000Z
+DTEND:20270530T165500Z
+SUMMARY:Liverpool v Bournemouth (EPL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Melbourne time: 1am Mon 31 May. Premier League. Kick-off 4pm lo
+ cal. Source: Liverpool FC / Premier League / UEFA fixtures.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-20270427-sf@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270427T190000Z
+DTEND:20270427T205500Z
+SUMMARY:TBC v TBC (UCL semi-final 1st leg)
+LOCATION:TBC
+DESCRIPTION:Melbourne time: 5am Wed 28 Apr. Champions League semi-final 1st
+  leg (tie A)\; teams set after the quarter-finals (draw 26 Feb 2027). Kick
+ -off 21:00 CEST. Source: UEFA.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-20270428-sf@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270428T190000Z
+DTEND:20270428T205500Z
+SUMMARY:TBC v TBC (UCL semi-final 1st leg)
+LOCATION:TBC
+DESCRIPTION:Melbourne time: 5am Thu 29 Apr. Champions League semi-final 1st
+  leg (tie B)\; teams set after the quarter-finals (draw 26 Feb 2027). Kick
+ -off 21:00 CEST. Source: UEFA.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-20270504-sf@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270504T190000Z
+DTEND:20270504T205500Z
+SUMMARY:TBC v TBC (UCL semi-final 2nd leg)
+LOCATION:TBC
+DESCRIPTION:Melbourne time: 5am Wed 5 May. Champions League semi-final 2nd 
+ leg (tie A)\; teams set after the quarter-finals (draw 26 Feb 2027). Kick-
+ off 21:00 CEST. Source: UEFA.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-20270505-sf@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270505T190000Z
+DTEND:20270505T205500Z
+SUMMARY:TBC v TBC (UCL semi-final 2nd leg)
+LOCATION:TBC
+DESCRIPTION:Melbourne time: 5am Thu 6 May. Champions League semi-final 2nd 
+ leg (tie B)\; teams set after the quarter-finals (draw 26 Feb 2027). Kick-
+ off 21:00 CEST. Source: UEFA.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2027-final@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270605T190000Z
+DTEND:20270605T205500Z
+SUMMARY:TBC v TBC (UCL Final)
+LOCATION:Estadio Metropolitano\, Madrid
+DESCRIPTION:Melbourne time: 5am Sun 6 Jun. Champions League final. Kick-off
+  21:00 CEST. Source: UEFA.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r1-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270321T021000Z
+DTEND:20270321T051000Z
+SUMMARY:North Melbourne v Port Adelaide (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 1:10pm Sun 21 Mar. AFL 2027 Round 1. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r2-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270326T041500Z
+DTEND:20270326T071500Z
+SUMMARY:North Melbourne v Carlton (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 3:15pm Fri 26 Mar. AFL 2027 Round 2. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r3-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270404T051500Z
+DTEND:20270404T081500Z
+SUMMARY:North Melbourne v West Coast (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 3:15pm Sun 4 Apr. AFL 2027 Round 3. Bye in Roun
+ d 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source:
+  AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r4-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270411T023000Z
+DTEND:20270411T053000Z
+SUMMARY:Essendon v North Melbourne (AFL)
+LOCATION:Norwood Oval\, Adelaide (Gather Round)
+DESCRIPTION:Melbourne time: 12:30pm Sun 11 Apr. AFL 2027 Round 4. Bye in Ro
+ und 13. Rounds 17–24 are a floating fixture (dates and times TBC). Sourc
+ e: AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r5-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270417T101000Z
+DTEND:20270417T131000Z
+SUMMARY:Fremantle v North Melbourne (AFL)
+LOCATION:Optus Stadium\, Perth
+DESCRIPTION:Melbourne time: 8:10pm Sat 17 Apr. AFL 2027 Round 5. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r6-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270424T061500Z
+DTEND:20270424T091500Z
+SUMMARY:Geelong v North Melbourne (AFL)
+LOCATION:GMHBA Stadium\, Geelong
+DESCRIPTION:Melbourne time: 4:15pm Sat 24 Apr. AFL 2027 Round 6. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r7-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270502T081000Z
+DTEND:20270502T111000Z
+SUMMARY:North Melbourne v St Kilda (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 6:10pm Sun 2 May. AFL 2027 Round 7. Bye in Roun
+ d 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source:
+  AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r8-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270508T093500Z
+DTEND:20270508T123500Z
+SUMMARY:Sydney v North Melbourne (AFL)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 7:35pm Sat 8 May. AFL 2027 Round 8. Bye in Roun
+ d 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source:
+  AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r9-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270516T081000Z
+DTEND:20270516T111000Z
+SUMMARY:North Melbourne v Collingwood (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 6:10pm Sun 16 May. AFL 2027 Round 9. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r10-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270522T063500Z
+DTEND:20270522T093500Z
+SUMMARY:Western Bulldogs v North Melbourne (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 4:35pm Sat 22 May. AFL 2027 Round 10. Bye in Ro
+ und 13. Rounds 17–24 are a floating fixture (dates and times TBC). Sourc
+ e: AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r11-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270530T051500Z
+DTEND:20270530T081500Z
+SUMMARY:North Melbourne v West Coast (AFL)
+LOCATION:Hands Oval\, Bunbury
+DESCRIPTION:Melbourne time: 3:15pm Sun 30 May. AFL 2027 Round 11. Bye in Ro
+ und 13. Rounds 17–24 are a floating fixture (dates and times TBC). Sourc
+ e: AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r12-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270605T093500Z
+DTEND:20270605T123500Z
+SUMMARY:North Melbourne v Fremantle (AFL)
+LOCATION:Optus Stadium\, Perth
+DESCRIPTION:Melbourne time: 7:35pm Sat 5 Jun. AFL 2027 Round 12. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r14-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270619T093500Z
+DTEND:20270619T123500Z
+SUMMARY:Essendon v North Melbourne (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 7:35pm Sat 19 Jun. AFL 2027 Round 14. Bye in Ro
+ und 13. Rounds 17–24 are a floating fixture (dates and times TBC). Sourc
+ e: AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r15-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270626T061500Z
+DTEND:20270626T091500Z
+SUMMARY:Adelaide v North Melbourne (AFL)
+LOCATION:Adelaide Oval
+DESCRIPTION:Melbourne time: 4:15pm Sat 26 Jun. AFL 2027 Round 15. Bye in Ro
+ und 13. Rounds 17–24 are a floating fixture (dates and times TBC). Sourc
+ e: AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afl-2027-r16-nmfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270703T093500Z
+DTEND:20270703T123500Z
+SUMMARY:Carlton v North Melbourne (AFL)
+LOCATION:Marvel Stadium
+DESCRIPTION:Melbourne time: 7:35pm Sat 3 Jul. AFL 2027 Round 16. Bye in Rou
+ nd 13. Rounds 17–24 are a floating fixture (dates and times TBC). Source
+ : AFL 2027 fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw9-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261219T084000Z
+DTEND:20261219T103500Z
+SUMMARY:Melbourne City v Melbourne Victory (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Sat 19 Dec. A-League Men 2026/27\, match
+ week 9. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw10-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261229T080000Z
+DTEND:20261229T095500Z
+SUMMARY:Melbourne Victory v Wellington Phoenix (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7pm Tue 29 Dec. A-League Men 2026/27\, matchwee
+ k 10. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw11-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270103T060000Z
+DTEND:20270103T075500Z
+SUMMARY:Melbourne Victory v Perth Glory (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 5pm Sun 3 Jan. A-League Men 2026/27\, matchweek
+  11. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw12-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270109T070000Z
+DTEND:20270109T085500Z
+SUMMARY:Brisbane Roar v Melbourne Victory (ALM)
+LOCATION:Kayo Stadium\, Brisbane
+DESCRIPTION:Melbourne time: 6pm Sat 9 Jan. A-League Men 2026/27\, matchweek
+  12. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw13-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270115T084000Z
+DTEND:20270115T103500Z
+SUMMARY:Melbourne Victory v Auckland FC (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Fri 15 Jan. A-League Men 2026/27\, match
+ week 13. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw14-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270126T060000Z
+DTEND:20270126T075500Z
+SUMMARY:Melbourne Victory v Sydney FC (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 5pm Tue 26 Jan. A-League Men 2026/27\, matchwee
+ k 14. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw15-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270130T060000Z
+DTEND:20270130T075500Z
+SUMMARY:Newcastle Jets v Melbourne Victory (ALM)
+LOCATION:McDonald Jones Stadium\, Newcastle
+DESCRIPTION:Melbourne time: 5pm Sat 30 Jan. A-League Men 2026/27\, matchwee
+ k 15. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw16-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270206T084000Z
+DTEND:20270206T103500Z
+SUMMARY:Adelaide United v Melbourne Victory (ALM)
+LOCATION:Coopers Stadium\, Adelaide
+DESCRIPTION:Melbourne time: 7:40pm Sat 6 Feb. A-League Men 2026/27\, matchw
+ eek 16. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw17-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270214T060000Z
+DTEND:20270214T075500Z
+SUMMARY:Melbourne Victory v Western Sydney Wanderers (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 5pm Sun 14 Feb. A-League Men 2026/27\, matchwee
+ k 17. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw19-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270227T084000Z
+DTEND:20270227T103500Z
+SUMMARY:Melbourne Victory v Macarthur FC (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Sat 27 Feb. A-League Men 2026/27\, match
+ week 19. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw20-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270306T084000Z
+DTEND:20270306T103500Z
+SUMMARY:Melbourne Victory v Melbourne City (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Sat 6 Mar. A-League Men 2026/27\, matchw
+ eek 20. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw21-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270314T080000Z
+DTEND:20270314T095500Z
+SUMMARY:Perth Glory v Melbourne Victory (ALM)
+LOCATION:HBF Park\, Perth
+DESCRIPTION:Melbourne time: 7pm Sun 14 Mar. A-League Men 2026/27\, matchwee
+ k 21. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw22-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270321T060000Z
+DTEND:20270321T075500Z
+SUMMARY:Brisbane Roar v Melbourne Victory (ALM)
+LOCATION:Suncorp Stadium\, Brisbane
+DESCRIPTION:Melbourne time: 5pm Sun 21 Mar. A-League Men 2026/27\, matchwee
+ k 22. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw23-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270404T050000Z
+DTEND:20270404T065500Z
+SUMMARY:Central Coast Mariners v Melbourne Victory (ALM)
+LOCATION:polytec Stadium\, Gosford
+DESCRIPTION:Melbourne time: 3pm Sun 4 Apr. A-League Men 2026/27\, matchweek
+  23. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw24-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270410T094000Z
+DTEND:20270410T113500Z
+SUMMARY:Melbourne Victory v Sydney FC (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Sat 10 Apr. A-League Men 2026/27\, match
+ week 24. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw25-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270417T094000Z
+DTEND:20270417T113500Z
+SUMMARY:Melbourne Victory v Adelaide United (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 7:40pm Sat 17 Apr. A-League Men 2026/27\, match
+ week 25. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw26-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270426T090000Z
+DTEND:20270426T105500Z
+SUMMARY:Macarthur FC v Melbourne Victory (ALM)
+LOCATION:Campbelltown Stadium\, Sydney
+DESCRIPTION:Melbourne time: 7pm Mon 26 Apr. A-League Men 2026/27\, matchwee
+ k 26. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw27-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270502T050000Z
+DTEND:20270502T065500Z
+SUMMARY:Western Sydney Wanderers v Melbourne Victory (ALM)
+LOCATION:CommBank Stadium\, Sydney
+DESCRIPTION:Melbourne time: 3pm Sun 2 May. A-League Men 2026/27\, matchweek
+  27. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alm-2627-mw28-mvfc@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270509T050000Z
+DTEND:20270509T065500Z
+SUMMARY:Melbourne Victory v Brisbane Roar (ALM)
+LOCATION:AAMI Park\, Melbourne
+DESCRIPTION:Melbourne time: 3pm Sun 9 May. A-League Men 2026/27\, matchweek
+  28. Source: Melbourne Victory fixture.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t2-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261217T003000Z
+DTEND:20261217T073000Z
+SUMMARY:Australia v New Zealand (2nd Test\, Day 1)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Melbourne time: 11:30am Thu 17 Dec. 2nd Test\, day 1 of 5 (play
+  11:00am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t2-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261218T003000Z
+DTEND:20261218T073000Z
+SUMMARY:Australia v New Zealand (2nd Test\, Day 2)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Melbourne time: 11:30am Fri 18 Dec. 2nd Test\, day 2 of 5 (play
+  11:00am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t2-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261219T003000Z
+DTEND:20261219T073000Z
+SUMMARY:Australia v New Zealand (2nd Test\, Day 3)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Melbourne time: 11:30am Sat 19 Dec. 2nd Test\, day 3 of 5 (play
+  11:00am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t2-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261220T003000Z
+DTEND:20261220T073000Z
+SUMMARY:Australia v New Zealand (2nd Test\, Day 4)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Melbourne time: 11:30am Sun 20 Dec. 2nd Test\, day 4 of 5 (play
+  11:00am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t2-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261221T003000Z
+DTEND:20261221T073000Z
+SUMMARY:Australia v New Zealand (2nd Test\, Day 5)
+LOCATION:Adelaide Oval\, Adelaide
+DESCRIPTION:Melbourne time: 11:30am Mon 21 Dec. 2nd Test\, day 5 of 5 (play
+  11:00am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t3-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261225T233000Z
+DTEND:20261226T063000Z
+SUMMARY:Australia v New Zealand (3rd Test\, Day 1)
+LOCATION:MCG\, Melbourne
+DESCRIPTION:Melbourne time: 10:30am Sat 26 Dec. 3rd Test\, day 1 of 5 (play
+  10:30am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t3-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261226T233000Z
+DTEND:20261227T063000Z
+SUMMARY:Australia v New Zealand (3rd Test\, Day 2)
+LOCATION:MCG\, Melbourne
+DESCRIPTION:Melbourne time: 10:30am Sun 27 Dec. 3rd Test\, day 2 of 5 (play
+  10:30am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t3-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261227T233000Z
+DTEND:20261228T063000Z
+SUMMARY:Australia v New Zealand (3rd Test\, Day 3)
+LOCATION:MCG\, Melbourne
+DESCRIPTION:Melbourne time: 10:30am Mon 28 Dec. 3rd Test\, day 3 of 5 (play
+  10:30am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t3-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261228T233000Z
+DTEND:20261229T063000Z
+SUMMARY:Australia v New Zealand (3rd Test\, Day 4)
+LOCATION:MCG\, Melbourne
+DESCRIPTION:Melbourne time: 10:30am Tue 29 Dec. 3rd Test\, day 4 of 5 (play
+  10:30am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2026-t3-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20261229T233000Z
+DTEND:20261230T063000Z
+SUMMARY:Australia v New Zealand (3rd Test\, Day 5)
+LOCATION:MCG\, Melbourne
+DESCRIPTION:Melbourne time: 10:30am Wed 30 Dec. 3rd Test\, day 5 of 5 (play
+  10:30am local\; later days only if the match is still going). Men's Tests
+  on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedul
+ e.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2027-t4-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270103T233000Z
+DTEND:20270104T063000Z
+SUMMARY:Australia v New Zealand (4th Test\, Day 1)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 10:30am Mon 4 Jan. 4th Test\, day 1 of 5 (play 
+ 10:30am local\; later days only if the match is still going). Men's Tests 
+ on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedule
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2027-t4-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270104T233000Z
+DTEND:20270105T063000Z
+SUMMARY:Australia v New Zealand (4th Test\, Day 2)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 10:30am Tue 5 Jan. 4th Test\, day 2 of 5 (play 
+ 10:30am local\; later days only if the match is still going). Men's Tests 
+ on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedule
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2027-t4-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270105T233000Z
+DTEND:20270106T063000Z
+SUMMARY:Australia v New Zealand (4th Test\, Day 3)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 10:30am Wed 6 Jan. 4th Test\, day 3 of 5 (play 
+ 10:30am local\; later days only if the match is still going). Men's Tests 
+ on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedule
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2027-t4-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270106T233000Z
+DTEND:20270107T063000Z
+SUMMARY:Australia v New Zealand (4th Test\, Day 4)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 10:30am Thu 7 Jan. 4th Test\, day 4 of 5 (play 
+ 10:30am local\; later days only if the match is still going). Men's Tests 
+ on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedule
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausnz-2027-t4-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270107T233000Z
+DTEND:20270108T063000Z
+SUMMARY:Australia v New Zealand (4th Test\, Day 5)
+LOCATION:SCG\, Sydney
+DESCRIPTION:Melbourne time: 10:30am Fri 8 Jan. 4th Test\, day 5 of 5 (play 
+ 10:30am local\; later days only if the match is still going). Men's Tests 
+ on Foxtel/Kayo and Seven/7plus. Source: Cricket Australia 2026-27 schedule
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausengl-2027-150th-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270311T030000Z
+DTEND:20270311T100000Z
+SUMMARY:Australia v England (150th Anniversary Test\, Day 1)
+LOCATION:MCG\, Melbourne (day-night)
+DESCRIPTION:Melbourne time: 2pm Thu 11 Mar. 150th Anniversary Test\, day 1 
+ of 5 (play 2:00pm local\; later days only if the match is still going). Da
+ y-night Test. Men's Tests on Foxtel/Kayo and Seven/7plus. Source: Cricket 
+ Australia 2026-27 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausengl-2027-150th-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270312T030000Z
+DTEND:20270312T100000Z
+SUMMARY:Australia v England (150th Anniversary Test\, Day 2)
+LOCATION:MCG\, Melbourne (day-night)
+DESCRIPTION:Melbourne time: 2pm Fri 12 Mar. 150th Anniversary Test\, day 2 
+ of 5 (play 2:00pm local\; later days only if the match is still going). Da
+ y-night Test. Men's Tests on Foxtel/Kayo and Seven/7plus. Source: Cricket 
+ Australia 2026-27 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausengl-2027-150th-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270313T030000Z
+DTEND:20270313T100000Z
+SUMMARY:Australia v England (150th Anniversary Test\, Day 3)
+LOCATION:MCG\, Melbourne (day-night)
+DESCRIPTION:Melbourne time: 2pm Sat 13 Mar. 150th Anniversary Test\, day 3 
+ of 5 (play 2:00pm local\; later days only if the match is still going). Da
+ y-night Test. Men's Tests on Foxtel/Kayo and Seven/7plus. Source: Cricket 
+ Australia 2026-27 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausengl-2027-150th-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270314T030000Z
+DTEND:20270314T100000Z
+SUMMARY:Australia v England (150th Anniversary Test\, Day 4)
+LOCATION:MCG\, Melbourne (day-night)
+DESCRIPTION:Melbourne time: 2pm Sun 14 Mar. 150th Anniversary Test\, day 4 
+ of 5 (play 2:00pm local\; later days only if the match is still going). Da
+ y-night Test. Men's Tests on Foxtel/Kayo and Seven/7plus. Source: Cricket 
+ Australia 2026-27 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ausengl-2027-150th-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270315T030000Z
+DTEND:20270315T100000Z
+SUMMARY:Australia v England (150th Anniversary Test\, Day 5)
+LOCATION:MCG\, Melbourne (day-night)
+DESCRIPTION:Melbourne time: 2pm Mon 15 Mar. 150th Anniversary Test\, day 5 
+ of 5 (play 2:00pm local\; later days only if the match is still going). Da
+ y-night Test. Men's Tests on Foxtel/Kayo and Seven/7plus. Source: Cricket 
+ Australia 2026-27 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t1-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270618T100000Z
+DTEND:20270618T170000Z
+SUMMARY:England v Australia (Ashes 1st Test\, Day 1)
+LOCATION:Trent Bridge\, Nottingham
+DESCRIPTION:Melbourne time: 8pm Fri 18 Jun. Ashes 1st Test\, day 1 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t1-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270619T100000Z
+DTEND:20270619T170000Z
+SUMMARY:England v Australia (Ashes 1st Test\, Day 2)
+LOCATION:Trent Bridge\, Nottingham
+DESCRIPTION:Melbourne time: 8pm Sat 19 Jun. Ashes 1st Test\, day 2 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t1-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270620T100000Z
+DTEND:20270620T170000Z
+SUMMARY:England v Australia (Ashes 1st Test\, Day 3)
+LOCATION:Trent Bridge\, Nottingham
+DESCRIPTION:Melbourne time: 8pm Sun 20 Jun. Ashes 1st Test\, day 3 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t1-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270621T100000Z
+DTEND:20270621T170000Z
+SUMMARY:England v Australia (Ashes 1st Test\, Day 4)
+LOCATION:Trent Bridge\, Nottingham
+DESCRIPTION:Melbourne time: 8pm Mon 21 Jun. Ashes 1st Test\, day 4 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t1-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270622T100000Z
+DTEND:20270622T170000Z
+SUMMARY:England v Australia (Ashes 1st Test\, Day 5)
+LOCATION:Trent Bridge\, Nottingham
+DESCRIPTION:Melbourne time: 8pm Tue 22 Jun. Ashes 1st Test\, day 5 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t2-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270630T100000Z
+DTEND:20270630T170000Z
+SUMMARY:England v Australia (Ashes 2nd Test\, Day 1)
+LOCATION:Lord's\, London
+DESCRIPTION:Melbourne time: 8pm Wed 30 Jun. Ashes 2nd Test\, day 1 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t2-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270701T100000Z
+DTEND:20270701T170000Z
+SUMMARY:England v Australia (Ashes 2nd Test\, Day 2)
+LOCATION:Lord's\, London
+DESCRIPTION:Melbourne time: 8pm Thu 1 Jul. Ashes 2nd Test\, day 2 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t2-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270702T100000Z
+DTEND:20270702T170000Z
+SUMMARY:England v Australia (Ashes 2nd Test\, Day 3)
+LOCATION:Lord's\, London
+DESCRIPTION:Melbourne time: 8pm Fri 2 Jul. Ashes 2nd Test\, day 3 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t2-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270703T100000Z
+DTEND:20270703T170000Z
+SUMMARY:England v Australia (Ashes 2nd Test\, Day 4)
+LOCATION:Lord's\, London
+DESCRIPTION:Melbourne time: 8pm Sat 3 Jul. Ashes 2nd Test\, day 4 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t2-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270704T100000Z
+DTEND:20270704T170000Z
+SUMMARY:England v Australia (Ashes 2nd Test\, Day 5)
+LOCATION:Lord's\, London
+DESCRIPTION:Melbourne time: 8pm Sun 4 Jul. Ashes 2nd Test\, day 5 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t3-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270708T100000Z
+DTEND:20270708T170000Z
+SUMMARY:England v Australia (Ashes 3rd Test\, Day 1)
+LOCATION:Edgbaston\, Birmingham
+DESCRIPTION:Melbourne time: 8pm Thu 8 Jul. Ashes 3rd Test\, day 1 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t3-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270709T100000Z
+DTEND:20270709T170000Z
+SUMMARY:England v Australia (Ashes 3rd Test\, Day 2)
+LOCATION:Edgbaston\, Birmingham
+DESCRIPTION:Melbourne time: 8pm Fri 9 Jul. Ashes 3rd Test\, day 2 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t3-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270710T100000Z
+DTEND:20270710T170000Z
+SUMMARY:England v Australia (Ashes 3rd Test\, Day 3)
+LOCATION:Edgbaston\, Birmingham
+DESCRIPTION:Melbourne time: 8pm Sat 10 Jul. Ashes 3rd Test\, day 3 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t3-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270711T100000Z
+DTEND:20270711T170000Z
+SUMMARY:England v Australia (Ashes 3rd Test\, Day 4)
+LOCATION:Edgbaston\, Birmingham
+DESCRIPTION:Melbourne time: 8pm Sun 11 Jul. Ashes 3rd Test\, day 4 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t3-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270712T100000Z
+DTEND:20270712T170000Z
+SUMMARY:England v Australia (Ashes 3rd Test\, Day 5)
+LOCATION:Edgbaston\, Birmingham
+DESCRIPTION:Melbourne time: 8pm Mon 12 Jul. Ashes 3rd Test\, day 5 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t4-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270721T100000Z
+DTEND:20270721T170000Z
+SUMMARY:England v Australia (Ashes 4th Test\, Day 1)
+LOCATION:Utilita Bowl\, Southampton
+DESCRIPTION:Melbourne time: 8pm Wed 21 Jul. Ashes 4th Test\, day 1 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t4-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270722T100000Z
+DTEND:20270722T170000Z
+SUMMARY:England v Australia (Ashes 4th Test\, Day 2)
+LOCATION:Utilita Bowl\, Southampton
+DESCRIPTION:Melbourne time: 8pm Thu 22 Jul. Ashes 4th Test\, day 2 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t4-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270723T100000Z
+DTEND:20270723T170000Z
+SUMMARY:England v Australia (Ashes 4th Test\, Day 3)
+LOCATION:Utilita Bowl\, Southampton
+DESCRIPTION:Melbourne time: 8pm Fri 23 Jul. Ashes 4th Test\, day 3 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t4-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270724T100000Z
+DTEND:20270724T170000Z
+SUMMARY:England v Australia (Ashes 4th Test\, Day 4)
+LOCATION:Utilita Bowl\, Southampton
+DESCRIPTION:Melbourne time: 8pm Sat 24 Jul. Ashes 4th Test\, day 4 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t4-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270725T100000Z
+DTEND:20270725T170000Z
+SUMMARY:England v Australia (Ashes 4th Test\, Day 5)
+LOCATION:Utilita Bowl\, Southampton
+DESCRIPTION:Melbourne time: 8pm Sun 25 Jul. Ashes 4th Test\, day 5 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t5-d1@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270729T100000Z
+DTEND:20270729T170000Z
+SUMMARY:England v Australia (Ashes 5th Test\, Day 1)
+LOCATION:The Kia Oval\, London
+DESCRIPTION:Melbourne time: 8pm Thu 29 Jul. Ashes 5th Test\, day 1 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t5-d2@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270730T100000Z
+DTEND:20270730T170000Z
+SUMMARY:England v Australia (Ashes 5th Test\, Day 2)
+LOCATION:The Kia Oval\, London
+DESCRIPTION:Melbourne time: 8pm Fri 30 Jul. Ashes 5th Test\, day 2 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t5-d3@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270731T100000Z
+DTEND:20270731T170000Z
+SUMMARY:England v Australia (Ashes 5th Test\, Day 3)
+LOCATION:The Kia Oval\, London
+DESCRIPTION:Melbourne time: 8pm Sat 31 Jul. Ashes 5th Test\, day 3 of 5 (pl
+ ay 11:00am local\; later days only if the match is still going). Start tim
+ e ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t5-d4@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270801T100000Z
+DTEND:20270801T170000Z
+SUMMARY:England v Australia (Ashes 5th Test\, Day 4)
+LOCATION:The Kia Oval\, London
+DESCRIPTION:Melbourne time: 8pm Sun 1 Aug. Ashes 5th Test\, day 4 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-ashes-2027-t5-d5@sport-cal
+DTSTAMP:20261217T112208Z
+DTSTART:20270802T100000Z
+DTEND:20270802T170000Z
+SUMMARY:England v Australia (Ashes 5th Test\, Day 5)
+LOCATION:The Kia Oval\, London
+DESCRIPTION:Melbourne time: 8pm Mon 2 Aug. Ashes 5th Test\, day 5 of 5 (pla
+ y 11:00am local\; later days only if the match is still going). Start time
+  ~11am UK (confirm closer to the series). Source: ECB 2027 schedule.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

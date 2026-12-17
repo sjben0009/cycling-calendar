@@ -1,6 +1,6 @@
-# Men's Pro Cycling calendar
+# Sport calendar
 
-Men's pro road racing and cyclocross, plus major Victorian participation rides. Updated daily as new dates are announced.
+Men's pro road racing and cyclocross, major Victorian participation rides, Liverpool FC, the Champions League semi-finals and final, North Melbourne (AFL), Melbourne Victory (A-League Men), the Socceroos and the Australian men's cricket team. Updated daily as new dates are announced.
 
 Subscribe (Apple Calendar / iCloud):
 
@@ -10,6 +10,7 @@ Subscribe (Apple Calendar / iCloud):
 - Mac: Calendar → File → New Calendar Subscription
 
 Key:
+- Football, AFL and cricket titles: Home v Away (competition), e.g. EPL, FAC, UCL, EFL, AFL, ALM, Test/ODI/T20I
 - 🏆 = Monuments, Grand Tours, Worlds, Olympics
 - CX = cyclocross
 - 🚲 = Victorian participation rides: big rides, sportives and gravel events

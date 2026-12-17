@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sjben0009//future-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Future Events
+X-WR-TIMEZONE:Australia/Melbourne
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:the-odyssey-bluray-au-2026@future-events
+DTSTAMP:20261217T115036Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:💿Odyssey (4K)
+DESCRIPTION:Full name: The Odyssey (Christopher Nolan) released on 4K Ultra
+  HD\, Blu-ray\, DVD and digital in Australia. Australian release date (US 
+ was 17 Nov 2026). Source: Universal Pictures Home Entertainment via The AU
+  Review / TV Central\; EzyDVD and JB Hi-Fi listings.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

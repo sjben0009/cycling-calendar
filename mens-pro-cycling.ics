@@ -1,0 +1,763 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Mens Pro Cycling//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Men's Pro Cycling
+X-WR-TIMEZONE:Australia/Melbourne
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cx-cx-world-cup-antwerp-mvdp-v-wva-20261219@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CX World Cup Antwerp ⭐ MVDP v WVA
+LOCATION:Antwerp\, Belgium
+DESCRIPTION:Cyclocross World Cup round 4. Season debut for both Van der Poe
+ l and Van Aert – first head-to-head of the winter. Del Grosso also racin
+ g. World Cup rounds are on Stan Sport in Australia. Elite men usually star
+ t mid-afternoon local time = roughly 1am Melbourne time the following morn
+ ing (check times closer to the day). Source: UCI CX calendar\, team announ
+ cements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-koksijde-mvdp-v-wva-20261220@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:CX World Cup Koksijde ⭐ MVDP v WVA
+LOCATION:Koksijde\, Belgium
+DESCRIPTION:Cyclocross World Cup round 5 – the famous sand dunes course. 
+ Van der Poel and Van Aert both racing. World Cup rounds are on Stan Sport 
+ in Australia. Elite men usually start mid-afternoon local time = roughly 1
+ am Melbourne time the following morning (check times closer to the day). S
+ ource: UCI CX calendar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-gavere-mvdp-v-wva-20261226@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:CX World Cup Gavere ⭐ MVDP v WVA
+LOCATION:Gavere\, Belgium
+DESCRIPTION:Cyclocross World Cup round 6 (Boxing Day). Van der Poel and Van
+  Aert both racing. World Cup rounds are on Stan Sport in Australia. Elite 
+ men usually start mid-afternoon local time = roughly 1am Melbourne time th
+ e following morning (check times closer to the day). Source: UCI CX calend
+ ar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-namur-20261227@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:CX World Cup Namur
+LOCATION:Namur\, Belgium
+DESCRIPTION:Cyclocross World Cup round 7 – steep citadel course. Neither 
+ Van der Poel nor Van Aert scheduled. World Cup rounds are on Stan Sport in
+  Australia. Elite men usually start mid-afternoon local time = roughly 1am
+  Melbourne time the following morning (check times closer to the day). Sou
+ rce: UCI CX calendar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-besanon-20261229@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:CX World Cup Besançon
+LOCATION:Besançon\, France
+DESCRIPTION:Cyclocross World Cup round 8. Neither Van der Poel nor Van Aert
+  scheduled. World Cup rounds are on Stan Sport in Australia. Elite men usu
+ ally start mid-afternoon local time = roughly 1am Melbourne time the follo
+ wing morning (check times closer to the day). Source: UCI CX calendar\, te
+ am announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-superprestige-diegem-night-race-wva-20261230@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:CX Superprestige Diegem (night race) – WVA
+LOCATION:Diegem\, Belgium
+DESCRIPTION:Superprestige night race under floodlights. Van Aert racing (no
+  Van der Poel). Not a World Cup – may not be on Stan. Elite men race in 
+ the evening local time = early morning Melbourne time the next day. Source
+ : UCI CX calendar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-x2o-trophy-baal-gp-sven-nys-wva-20270101@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CX X2O Trophy Baal (GP Sven Nys) – WVA
+LOCATION:Baal\, Belgium
+DESCRIPTION:New Year's Day classic. Van Aert racing (no Van der Poel). Not 
+ a World Cup – may not be on Stan. Elite men usually start mid-afternoon 
+ local time = roughly 1am Melbourne time the following morning (check times
+  closer to the day). Source: UCI CX calendar\, team announcements and cycl
+ ing press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-zonhoven-mvdp-v-wva-20270103@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:CX World Cup Zonhoven ⭐ MVDP v WVA
+LOCATION:Zonhoven\, Belgium
+DESCRIPTION:Cyclocross World Cup round 9 – the sand pit. Van der Poel and
+  Van Aert both racing. World Cup rounds are on Stan Sport in Australia. El
+ ite men usually start mid-afternoon local time = roughly 1am Melbourne tim
+ e the following morning (check times closer to the day). Source: UCI CX ca
+ lendar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-belgian-national-champs-wva-20270110@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CX Belgian National Champs – WVA
+LOCATION:Bilzen\, Belgium
+DESCRIPTION:Belgian cyclocross championships. Van Aert racing for the first
+  time since 2022. Elite men usually start mid-afternoon local time = rough
+ ly 1am Melbourne time the following morning (check times closer to the day
+ ). Source: UCI CX calendar\, team announcements and cycling press (Dec 202
+ 6).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-benidorm-20270117@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:CX World Cup Benidorm
+LOCATION:Benidorm\, Spain
+DESCRIPTION:Cyclocross World Cup round 10. Neither Van der Poel nor Van Aer
+ t scheduled. World Cup rounds are on Stan Sport in Australia. Elite men us
+ ually start mid-afternoon local time = roughly 1am Melbourne time the foll
+ owing morning (check times closer to the day). Source: UCI CX calendar\, t
+ eam announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-hamme-mvdp-tbc-v-wva-20270123@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:CX World Cup Hamme ⭐ MVDP (TBC) v WVA
+LOCATION:Hamme\, Belgium
+DESCRIPTION:Cyclocross World Cup round 11. Van Aert racing\; Van der Poel l
+ isted but TBC. World Cup rounds are on Stan Sport in Australia. Elite men 
+ usually start mid-afternoon local time = roughly 1am Melbourne time the fo
+ llowing morning (check times closer to the day). Source: UCI CX calendar\,
+  team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-cup-hoogerheide-mvdp-20270124@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CX World Cup Hoogerheide ⭐ MVDP
+LOCATION:Hoogerheide\, Netherlands
+DESCRIPTION:Cyclocross World Cup final round – Van der Poel's home race. 
+ Van Aert not scheduled. World Cup rounds are on Stan Sport in Australia. E
+ lite men usually start mid-afternoon local time = roughly 1am Melbourne ti
+ me the following morning (check times closer to the day). Source: UCI CX c
+ alendar\, team announcements and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cx-cx-world-championships-men-s-elite-mvdp-v-wva-20270131@mens-wt
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CX World Championships – Men's Elite 🏆 ⭐ MVDP v WVA
+LOCATION:Ostend\, Belgium
+DESCRIPTION:Cyclocross Worlds on the Belgian coast. Van der Poel goes for a
+  record-extending 9th title (his first child is due in January)\; Van Aert
+  racing at home subject to Belgian selection. Elite men usually start mid-
+ afternoon local time = roughly 1am Melbourne time the following morning (c
+ heck times closer to the day). Source: UCI CX calendar\, team announcement
+ s and cycling press (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-road-nationals-time-trials-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270108
+SUMMARY:Aus Road Nationals – Time Trials
+LOCATION:Perth High Performance Centre\, WA
+DESCRIPTION:Non-WorldTour. Australian national championships – elite TTs 
+ across these two days. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-road-nationals-criteriums-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Aus Road Nationals – Criteriums
+LOCATION:Northbridge\, Perth WA
+DESCRIPTION:Non-WorldTour. Australian national championships. Source: UCI 2
+ 027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aus-road-nationals-road-races-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aus Road Nationals – Road Races
+LOCATION:Kings Park & Perth CBD\, WA
+DESCRIPTION:Non-WorldTour. Australian national championships – elite men'
+ s road race expected on the Sunday (10 Jan)\; Luke Durbridge's final pro r
+ ace. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santos-tour-down-under-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270125
+SUMMARY:Santos Tour Down Under
+LOCATION:Australia
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:surf-coast-classic-men-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Surf Coast Classic (men)
+LOCATION:Surf Coast\, VIC
+DESCRIPTION:Non-WorldTour (UCI ProSeries). Part of Cadel Evans race week. S
+ ource: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cadel-evans-great-ocean-road-race-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cadel Evans Great Ocean Road Race
+LOCATION:Australia (Geelong)
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:uae-tour-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+SUMMARY:UAE Tour
+LOCATION:United Arab Emirates
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:omloop-nieuwsblad-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Omloop Nieuwsblad
+LOCATION:Belgium
+DESCRIPTION:One-day – opening weekend of the cobbled Classics. Source: UC
+ I 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kuurne-brussels-kuurne-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kuurne–Brussels–Kuurne
+LOCATION:Belgium
+DESCRIPTION:Non-WorldTour. Second half of the Belgian opening weekend. Sour
+ ce: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strade-bianche-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Strade Bianche
+LOCATION:Italy
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270315
+SUMMARY:Paris–Nice
+LOCATION:France
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270315
+SUMMARY:Tirreno–Adriatico
+LOCATION:Italy
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:milano-sanremo-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Milano–Sanremo 🏆
+LOCATION:Italy
+DESCRIPTION:One-day – Monument. Source: UCI 2027 calendars\, race organis
+ ers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:volta-a-catalunya-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+SUMMARY:Volta a Catalunya
+LOCATION:Spain
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ronde-van-brugge-tour-of-bruges-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Ronde van Brugge – Tour of Bruges
+LOCATION:Belgium
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3-saxo-classic-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:E3 Saxo Classic
+LOCATION:Belgium
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:in-flanders-fields-gent-wevelgem-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:In Flanders Fields (Gent–Wevelgem)
+LOCATION:Belgium
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dwars-door-vlaanderen-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Dwars door Vlaanderen
+LOCATION:Belgium
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-of-flanders-ronde-van-vlaanderen-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Tour of Flanders (Ronde van Vlaanderen) 🏆
+LOCATION:Belgium
+DESCRIPTION:One-day – Monument. Source: UCI 2027 calendars\, race organis
+ ers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:itzulia-basque-country-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270411
+SUMMARY:Itzulia Basque Country
+LOCATION:Spain
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scheldeprijs-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Scheldeprijs
+LOCATION:Middelburg → Schoten\, Belgium
+DESCRIPTION:Non-WorldTour. The sprinters' classic\; 2027 start moves to Mid
+ delburg. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-roubaix-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Paris–Roubaix 🏆
+LOCATION:France
+DESCRIPTION:One-day – Monument. Source: UCI 2027 calendars\, race organis
+ ers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:brabantse-pijl-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Brabantse Pijl
+LOCATION:Overijse\, Belgium
+DESCRIPTION:Non-WorldTour. Bridge between cobbled and Ardennes Classics. So
+ urce: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amstel-gold-race-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Amstel Gold Race
+LOCATION:Netherlands
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:la-fl-che-wallonne-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:La Flèche Wallonne
+LOCATION:Belgium
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:li-ge-bastogne-li-ge-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Liège–Bastogne–Liège 🏆
+LOCATION:Belgium
+DESCRIPTION:One-day – Monument. Source: UCI 2027 calendars\, race organis
+ ers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-romandie-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270503
+SUMMARY:Tour de Romandie
+LOCATION:Switzerland
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eschborn-frankfurt-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Eschborn–Frankfurt
+LOCATION:Germany
+DESCRIPTION:One-day. UCI calendar first showed 2 May\; later reports say th
+ at was an error and it stays on 1 May – check closer to the date. Source
+ : UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-d-italia-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270531
+SUMMARY:Giro d'Italia 🏆
+LOCATION:Italy
+DESCRIPTION:GRAND TOUR. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-auvergne-rh-ne-alpes-formerly-dauphin-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270614
+SUMMARY:Tour Auvergne–Rhône-Alpes (formerly Dauphiné)
+LOCATION:France
+DESCRIPTION:Stage race – key Tour de France warm-up. Source: UCI 2027 cal
+ endars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-sprint-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Copenhagen Sprint
+LOCATION:Denmark
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-suisse-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270621
+SUMMARY:Tour de Suisse
+LOCATION:Switzerland
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270726
+SUMMARY:Tour de France 🏆
+LOCATION:France
+DESCRIPTION:GRAND TOUR. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cl-sica-san-sebasti-n-dssk-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Clásica San Sebastián (DSSK)
+LOCATION:Spain
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-pologne-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270809
+SUMMARY:Tour de Pologne
+LOCATION:Poland
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adac-cyclassics-hamburg-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:ADAC Cyclassics Hamburg
+LOCATION:Germany
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:renewi-tour-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270823
+SUMMARY:Renewi Tour
+LOCATION:Belgium/Netherlands
+DESCRIPTION:Stage race. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bretagne-classic-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Bretagne Classic
+LOCATION:France
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-championships-men-s-elite-road-race-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:World Championships – Men's Elite Road Race 🏆
+LOCATION:Sallanches–Domancy\, Haute-Savoie\, France
+DESCRIPTION:World Championships – rainbow jersey. Hardest Worlds course i
+ n decades. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-championships-men-s-elite-time-trial-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:World Championships – Men's Elite Time Trial 🏆
+LOCATION:Lake Annecy (Annecy–Doussard)\, France
+DESCRIPTION:World Championships – elite men's and women's ITT on the same
+  day. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vuelta-a-espa-a-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270927
+SUMMARY:Vuelta a España 🏆
+LOCATION:Spain
+DESCRIPTION:GRAND TOUR. Source: UCI 2027 calendars\, race organisers and cy
+ cling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gp-cycliste-de-qu-bec-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:GP Cycliste de Québec
+LOCATION:Canada
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gp-cycliste-de-montr-al-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:GP Cycliste de Montréal
+LOCATION:Canada
+DESCRIPTION:One-day. Source: UCI 2027 calendars\, race organisers and cycli
+ ng press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:giro-dell-emilia-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Giro dell'Emilia
+LOCATION:Bologna (San Luca)\, Italy
+DESCRIPTION:Non-WorldTour. Start of the Italian autumn week leading to Lomb
+ ardia. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:il-lombardia-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Il Lombardia 🏆
+LOCATION:Italy
+DESCRIPTION:One-day – Monument\, season's final Classic. Source: UCI 2027
+  calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-tours-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Paris–Tours
+LOCATION:Chartres → Tours\, France
+DESCRIPTION:Non-WorldTour. Final big Classic of the year\, the day after Lo
+ mbardia. Source: UCI 2027 calendars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-of-guangxi-2027@mens-wt
+DTSTAMP:20261128T040000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271018
+SUMMARY:Tour of Guangxi
+LOCATION:China
+DESCRIPTION:Stage race – WorldTour season finale. Source: UCI 2027 calend
+ ars\, race organisers and cycling press.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour-de-france-2028@mens-wt
+DTSTAMP:20261217T020000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280717
+SUMMARY:Tour de France 🏆
+LOCATION:France (Grand Départ Reims)
+DESCRIPTION:GRAND TOUR. Confirmed: Saturday 24 June to Sunday 16 July – a
+  week earlier than usual because of the LA Olympics. Opening stages in Cha
+ mpagne/Grand Est with gravel roads. Source: UCI calendars\, race organiser
+ s and cycling press (checked Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:olympic-games-men-s-time-trial-2028@mens-wt
+DTSTAMP:20261217T020000Z
+DTSTART;VALUE=DATE:20280719
+DTEND;VALUE=DATE:20280720
+SUMMARY:Olympic Games – Men's Time Trial 🏆
+LOCATION:Los Angeles (LA Zoo → Griffith Observatory)
+DESCRIPTION:LA 2028 Olympics. Confirmed date (LA time) – this will be Thu
+ rsday 20 July in Melbourne. Source: UCI calendars\, race organisers and cy
+ cling press (checked Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:olympic-games-men-s-road-race-2028@mens-wt
+DTSTAMP:20261217T020000Z
+DTSTART;VALUE=DATE:20280723
+DTEND;VALUE=DATE:20280724
+SUMMARY:Olympic Games – Men's Road Race 🏆
+LOCATION:Los Angeles (Venice Beach → Griffith Observatory)
+DESCRIPTION:LA 2028 Olympics. Confirmed date (LA time) – this will be Mon
+ day 24 July in Melbourne. Women's road race is 22 July. Source: UCI calend
+ ars\, race organisers and cycling press (checked Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-championships-abu-dhabi-2028@mens-wt
+DTSTAMP:20261217T020000Z
+DTSTART;VALUE=DATE:20281022
+DTEND;VALUE=DATE:20281030
+SUMMARY:World Championships (Abu Dhabi) 🏆
+LOCATION:Abu Dhabi\, UAE
+DESCRIPTION:Road Worlds confirmed for 22–29 October (moved a week later f
+ or heat). Expected mostly flat/sprinter-friendly. Exact days for each race
+  TBC – men's elite road race likely on the final Sunday (29 Oct). Source
+ : UCI calendars\, race organisers and cycling press (checked Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

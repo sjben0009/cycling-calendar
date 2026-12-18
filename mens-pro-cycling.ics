@@ -9,50 +9,51 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cx-cx-world-cup-antwerp-mvdp-v-wva-20261219@mens-wt
-DTSTAMP:20261217T015407Z
-DTSTART:20261219T140000Z
-DTEND:20261219T150500Z
+DTSTAMP:20261218T015112Z
+DTSTART:20261219T141000Z
+DTEND:20261219T151000Z
 SUMMARY:🚴CX Antwerp
 LOCATION:Antwerp\, Belgium
-DESCRIPTION:Full name: CX World Cup Antwerp. Top 5 favourites (early picks 
- – start lists not yet confirmed): Mathieu van der Poel\, Thibau Nys\, Wo
- ut van Aert\, Michael Vanthourenhout\, Tibor Del Grosso. Where to watch in
-  Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on 
- current rights deals – check the guide closer to the day). Approx. Melbo
- urne time: start 1am Sun 20 Dec\, winner finishes ~2:05am Sun 20 Dec (esti
- mated from typical start times and previous editions – check closer to t
- he day). Cyclocross World Cup round 4. Source: UCI CX calendar\, team anno
- uncements and cycling press (Dec 2026).
+DESCRIPTION:Full name: CX World Cup Antwerp. Top 5 favourites (based on con
+ firmed start list – no betting market yet): Mathieu van der Poel\, Wout 
+ van Aert\, Michael Vanthourenhout\, Emiel Verstrynge\, Joran Wyseure. Wher
+ e to watch in Australia: Stan Sport (paid: Stan subscription + Sport add-o
+ n) (based on current rights deals – check the guide closer to the day). 
+ Approx. Melbourne time: start 1:10am Sun 20 Dec\, winner finishes ~2:10am 
+ Sun 20 Dec (official elite men's start 15:10 local\; finish estimated from
+  previous editions). Cyclocross World Cup round 4. Source: IDL Pro Cycling
+  start list and preview (15 Dec 2026)\, UCI CX calendar\, team announcemen
+ ts and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-koksijde-mvdp-v-wva-20261220@mens-wt
-DTSTAMP:20261217T015407Z
+DTSTAMP:20261218T015112Z
 DTSTART:20261220T140000Z
 DTEND:20261220T150500Z
 SUMMARY:🚴CX Koksijde
 LOCATION:Koksijde\, Belgium
 DESCRIPTION:Full name: CX World Cup Koksijde. Top 5 favourites (early picks
-  – start lists not yet confirmed): Mathieu van der Poel\, Thibau Nys\, W
- out van Aert\, Michael Vanthourenhout\, Tibor Del Grosso. Where to watch i
- n Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on
-  current rights deals – check the guide closer to the day). Approx. Melb
- ourne time: start 1am Mon 21 Dec\, winner finishes ~2:05am Mon 21 Dec (est
- imated from typical start times and previous editions – check closer to 
- the day). Cyclocross World Cup round 5 – the famous sand dunes course. S
- ource: UCI CX calendar\, team announcements and cycling press (Dec 2026).
+  – no betting market yet): Mathieu van der Poel\, Wout van Aert\, Michae
+ l Vanthourenhout\, Emiel Verstrynge\, Joran Wyseure. Where to watch in Aus
+ tralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on curr
+ ent rights deals – check the guide closer to the day). Approx. Melbourne
+  time: start 1am Mon 21 Dec\, winner finishes ~2:05am Mon 21 Dec (estimate
+ d from typical start times and previous editions – check closer to the d
+ ay). Cyclocross World Cup round 5 – the famous sand dunes course. Source
+ : UCI CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-gavere-mvdp-v-wva-20261226@mens-wt
-DTSTAMP:20261217T015407Z
+DTSTAMP:20261218T015112Z
 DTSTART:20261226T140000Z
 DTEND:20261226T150500Z
 SUMMARY:🚴CX Gavere
 LOCATION:Gavere\, Belgium
 DESCRIPTION:Full name: CX World Cup Gavere. Top 5 favourites (early picks 
- – start lists not yet confirmed): Mathieu van der Poel\, Thibau Nys\, Wo
- ut van Aert\, Michael Vanthourenhout\, Tibor Del Grosso. Where to watch in
+ – start lists not yet confirmed): Mathieu van der Poel\, Wout van Aert\,
+  Thibau Nys\, Michael Vanthourenhout\, Emiel Verstrynge. Where to watch in
   Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on 
  current rights deals – check the guide closer to the day). Approx. Melbo
  urne time: start 1am Sun 27 Dec\, winner finishes ~2:05am Sun 27 Dec (esti
@@ -63,54 +64,54 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-namur-20261227@mens-wt
-DTSTAMP:20261217T015407Z
+DTSTAMP:20261218T015112Z
 DTSTART:20261227T140000Z
 DTEND:20261227T150500Z
 SUMMARY:🚴CX Namur
 LOCATION:Namur\, Belgium
 DESCRIPTION:Full name: CX World Cup Namur. Top 5 favourites (early picks 
  – start lists not yet confirmed): Thibau Nys\, Michael Vanthourenhout\, 
- Tibor Del Grosso\, Emiel Verstrynge\, Joran Wyseure. Where to watch in Aus
- tralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on curr
- ent rights deals – check the guide closer to the day). Approx. Melbourne
-  time: start 1am Mon 28 Dec\, winner finishes ~2:05am Mon 28 Dec (estimate
- d from typical start times and previous editions – check closer to the d
- ay). Cyclocross World Cup round 7 – steep citadel course. Source: UCI CX
-  calendar\, team announcements and cycling press (Dec 2026).
+ Emiel Verstrynge\, Joran Wyseure\, Cameron Mason. Where to watch in Austra
+ lia: Stan Sport (paid: Stan subscription + Sport add-on) (based on current
+  rights deals – check the guide closer to the day). Approx. Melbourne ti
+ me: start 1am Mon 28 Dec\, winner finishes ~2:05am Mon 28 Dec (estimated f
+ rom typical start times and previous editions – check closer to the day)
+ . Cyclocross World Cup round 7 – steep citadel course. Source: UCI CX ca
+ lendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-besanon-20261229@mens-wt
-DTSTAMP:20261217T015407Z
+DTSTAMP:20261218T015112Z
 DTSTART:20261229T140000Z
 DTEND:20261229T150500Z
 SUMMARY:🚴CX Besançon
 LOCATION:Besançon\, France
 DESCRIPTION:Full name: CX World Cup Besançon. Top 5 favourites (early pick
  s – start lists not yet confirmed): Thibau Nys\, Michael Vanthourenhout\
- , Tibor Del Grosso\, Emiel Verstrynge\, Joran Wyseure. Where to watch in A
- ustralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on cu
- rrent rights deals – check the guide closer to the day). Approx. Melbour
- ne time: start 1am Wed 30 Dec\, winner finishes ~2:05am Wed 30 Dec (estima
- ted from typical start times and previous editions – check closer to the
-  day). Cyclocross World Cup round 8. Source: UCI CX calendar\, team announ
- cements and cycling press (Dec 2026).
+ , Emiel Verstrynge\, Joran Wyseure\, Cameron Mason. Where to watch in Aust
+ ralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on curre
+ nt rights deals – check the guide closer to the day). Approx. Melbourne 
+ time: start 1am Wed 30 Dec\, winner finishes ~2:05am Wed 30 Dec (estimated
+  from typical start times and previous editions – check closer to the da
+ y). Cyclocross World Cup round 8. Source: UCI CX calendar\, team announcem
+ ents and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-superprestige-diegem-night-race-wva-20261230@mens-wt
-DTSTAMP:20261217T014941Z
+DTSTAMP:20261218T015112Z
 DTSTART:20261230T194500Z
 DTEND:20261230T205000Z
 SUMMARY:🚴CX Diegem
 LOCATION:Diegem\, Belgium
 DESCRIPTION:Full name: CX Superprestige Diegem (night race). Top 5 favourit
  es (early picks – start lists not yet confirmed): Wout van Aert\, Thibau
-  Nys\, Michael Vanthourenhout\, Emiel Verstrynge\, Eli Iserbyt. Approx. Me
- lbourne time: start 6:45am Thu 31 Dec\, winner finishes ~7:50am Thu 31 Dec
-  (estimated from typical start times and previous editions – check close
- r to the day). Superprestige night race under floodlights. Source: UCI CX 
- calendar\, team announcements and cycling press (Dec 2026).
+  Nys\, Michael Vanthourenhout\, Emiel Verstrynge\, Joran Wyseure. Approx. 
+ Melbourne time: start 6:45am Thu 31 Dec\, winner finishes ~7:50am Thu 31 D
+ ec (estimated from typical start times and previous editions – check clo
+ ser to the day). Superprestige night race under floodlights. Source: UCI C
+ X calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -131,14 +132,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-zonhoven-mvdp-v-wva-20270103@mens-wt
-DTSTAMP:20261217T015407Z
+DTSTAMP:20261218T015112Z
 DTSTART:20270103T140000Z
 DTEND:20270103T150500Z
 SUMMARY:🚴CX Zonhoven
 LOCATION:Zonhoven\, Belgium
 DESCRIPTION:Full name: CX World Cup Zonhoven. Top 5 favourites (early picks
-  – start lists not yet confirmed): Mathieu van der Poel\, Thibau Nys\, W
- out van Aert\, Michael Vanthourenhout\, Tibor Del Grosso. Where to watch i
+  – start lists not yet confirmed): Mathieu van der Poel\, Wout van Aert\
+ , Thibau Nys\, Michael Vanthourenhout\, Emiel Verstrynge. Where to watch i
  n Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on
   current rights deals – check the guide closer to the day). Approx. Melb
  ourne time: start 1am Mon 4 Jan\, winner finishes ~2:05am Mon 4 Jan (estim
@@ -389,21 +390,6 @@ DESCRIPTION:Full name: Strade Bianche. Top 5 favourites (early picks – st
  Sat 6 Mar\, winner finishes ~2:05am Sun 7 Mar (estimated from typical star
  t times and previous editions – check closer to the day). One-day. Sourc
  e: UCI 2027 calendars\, race organisers and cycling press.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:paris-nice-2027@mens-wt
-DTSTAMP:20261217T011113Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270315
-SUMMARY:🚴Paris–Nice
-LOCATION:France
-DESCRIPTION:Full name: Paris–Nice · stages ~10:30pm–2:45am. Top 5 favo
- urites (early picks – start lists not yet confirmed): Jonas Vingegaard\,
-  Paul Seixas\, Remco Evenepoel\, Florian Lipowitz\, Juan Ayuso. Typical da
- ily stage in Melbourne time: starts ~10:30pm\, winner finishes ~2:45am (ne
- xt day) – varies by stage; estimated from previous editions. Stage race.
-  Source: UCI 2027 calendars\, race organisers and cycling press.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3725,6 +3711,357 @@ SUMMARY:🏅OLY Closing
 LOCATION:Los Angeles
 DESCRIPTION:Melbourne time: 11am Mon 31 Jul. Olympic Games closing ceremony
  \, 6pm PT. Source: LA28 competition schedule (subject to change).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-1@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270307T120500Z
+DTEND:20270307T160000Z
+SUMMARY:🚴P-N S1 🏁2★
+LOCATION:Île de loisirs du Val-de-Seine → Voisins-le-Bretonneux
+DESCRIPTION:Full name: Paris–Nice – Stage 1: Île de loisirs du Val-de-
+ Seine → Voisins-le-Bretonneux 🏁 ★★☆☆☆. Top 5 stage favourit
+ es (early picks – no betting market yet): Mads Pedersen\, Jasper Philips
+ en\, Olav Kooij\, Arnaud De Lie\, Tim Merlier. Overall Paris–Nice favour
+ ites (early picks – no betting market yet): Jonas Vingegaard\, Paul Seix
+ as\, Remco Evenepoel\, Florian Lipowitz\, Juan Ayuso. Flat stage\, 158km. 
+ Importance: ★★☆☆☆ (2/5 expected GC/race significance). Flat stag
+ e around the Paris region\, but the short steep Côte du Château de la Ma
+ deleine (700m at 10.1%) can split the bunch – punchy sprinters favoured.
+  Approx. Melbourne time: start 11:05pm Sun 7 Mar\, winner finishes ~3am Mo
+ n 8 Mar – estimated from typical stage timings\; official times are publ
+ ished closer to the race. Source: paris-nice.fr official 2027 route (unvei
+ led 16 Dec 2026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-2@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270308T110500Z
+DTEND:20270308T160000Z
+SUMMARY:🚴P-N S2 🏁2★
+LOCATION:Le Tremblay-sur-Mauldre → Romorantin-Lanthenay
+DESCRIPTION:Full name: Paris–Nice – Stage 2: Le Tremblay-sur-Mauldre 
+ → Romorantin-Lanthenay 🏁 ★★☆☆☆. Top 5 stage favourites (ear
+ ly picks – no betting market yet): Jasper Philipsen\, Olav Kooij\, Tim M
+ erlier\, Mads Pedersen\, Jonathan Milan. Flat stage\, 205km. Importance: 
+ ★★☆☆☆ (2/5 expected GC/race significance). Longest stage on expo
+ sed roads – echelons possible if the wind blows\, otherwise a bunch spri
+ nt. Approx. Melbourne time: start 10:05pm Mon 8 Mar\, winner finishes ~3am
+  Tue 9 Mar – estimated from typical stage timings\; official times are p
+ ublished closer to the race. Source: paris-nice.fr official 2027 route (un
+ veiled 16 Dec 2026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-3@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270309T105000Z
+DTEND:20270309T160000Z
+SUMMARY:🚴P-N S3 〰️3★
+LOCATION:Aigurande → Mont Gargan
+DESCRIPTION:Full name: Paris–Nice – Stage 3: Aigurande → Mont Gargan 
+ 〰️ ★★★☆☆. Top 5 stage favourites (early picks – no betting
+  market yet): Remco Evenepoel\, Jonas Vingegaard\, Paul Seixas\, Mattias S
+ kjelmose\, Romain Grégoire. Hilly stage\, 199km. Importance: ★★★☆
+ ☆ (3/5 expected GC/race significance). Mostly flat but finishes uphill o
+ n Mont Gargan (Haute-Vienne) – first GC gaps likely. Approx. Melbourne t
+ ime: start 9:50pm Tue 9 Mar\, winner finishes ~3am Wed 10 Mar – estimate
+ d from typical stage timings\; official times are published closer to the 
+ race. Source: paris-nice.fr official 2027 route (unveiled 16 Dec 2026)\; P
+ roCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-4@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270310T110500Z
+DTEND:20270310T160000Z
+SUMMARY:🚴P-N S4 〰️2★
+LOCATION:Saint-Léonard-de-Noblat → Gannat
+DESCRIPTION:Full name: Paris–Nice – Stage 4: Saint-Léonard-de-Noblat 
+ → Gannat 〰️ ★★☆☆☆. Top 5 stage favourites (early picks –
+  no betting market yet): Mads Pedersen\, Arnaud De Lie\, Romain Grégoire\
+ , Mattias Skjelmose\, Kévin Vauquelin. Hilly stage\, 189km. Importance: 
+ ★★☆☆☆ (2/5 expected GC/race significance). Rolling central-Franc
+ e stage for puncheurs or a reduced sprint. Approx. Melbourne time: start 1
+ 0:05pm Wed 10 Mar\, winner finishes ~3am Thu 11 Mar – estimated from typ
+ ical stage timings\; official times are published closer to the race. Sour
+ ce: paris-nice.fr official 2027 route (unveiled 16 Dec 2026)\; ProCyclingU
+ K.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-5@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270311T122500Z
+DTEND:20270311T160000Z
+SUMMARY:🚴P-N S5 〰️4★
+LOCATION:Saint-Étienne → Alboussière
+DESCRIPTION:Full name: Paris–Nice – Stage 5: Saint-Étienne → Albouss
+ ière 〰️ ★★★★☆. Top 5 stage favourites (early picks – no b
+ etting market yet): Remco Evenepoel\, Paul Seixas\, Jonas Vingegaard\, Rom
+ ain Grégoire\, Mattias Skjelmose. Hilly stage\, 136km. Importance: ★★
+ ★★☆ (4/5 expected GC/race significance). Short\, punchy stage with t
+ wo ascents of the Côte de Saint-Romain-de-Lerps (6.5km at 7.5%) – a rea
+ l GC test. Approx. Melbourne time: start 11:25pm Thu 11 Mar\, winner finis
+ hes ~3am Fri 12 Mar – estimated from typical stage timings\; official ti
+ mes are published closer to the race. Source: paris-nice.fr official 2027 
+ route (unveiled 16 Dec 2026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-6@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270312T112000Z
+DTEND:20270312T160000Z
+SUMMARY:🚴P-N S6 🏁1★
+LOCATION:Salon-de-Provence → Saint-Tropez
+DESCRIPTION:Full name: Paris–Nice – Stage 6: Salon-de-Provence → Sain
+ t-Tropez 🏁 ★☆☆☆☆. Top 5 stage favourites (early picks – no 
+ betting market yet): Jasper Philipsen\, Olav Kooij\, Tim Merlier\, Jonatha
+ n Milan\, Mads Pedersen. Flat stage\, 192km. Importance: ★☆☆☆☆ (
+ 1/5 expected GC/race significance). Last chance for the sprinters\, finish
+ ing in Saint-Tropez. Approx. Melbourne time: start 10:20pm Fri 12 Mar\, wi
+ nner finishes ~3am Sat 13 Mar – estimated from typical stage timings\; o
+ fficial times are published closer to the race. Source: paris-nice.fr offi
+ cial 2027 route (unveiled 16 Dec 2026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-7@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270313T130000Z
+DTEND:20270313T160000Z
+SUMMARY:🚴P-N S7 ⏱️5★
+LOCATION:Nice → Col d'Èze
+DESCRIPTION:Full name: Paris–Nice – Stage 7: Nice → Col d'Èze ⏱️
+  ★★★★★. Top 5 stage favourites (early picks – no betting marke
+ t yet): Remco Evenepoel\, Jonas Vingegaard\, Paul Seixas\, Florian Lipowit
+ z\, Juan Ayuso. Individual time trial (uphill)\, 11.4km. Importance: ★
+ ★★★★ (5/5 expected GC/race significance). Uphill individual time t
+ rial on the Col d'Èze (9.5km at 5.1%) – the first Èze TT since 2015 an
+ d likely decisive for the overall. Approx. Melbourne time: first riders ~1
+ 2am Sun 14 Mar\, last rider/winner finishes ~3am Sun 14 Mar – estimated 
+ from typical time-trial timings\; official start times are published close
+ r to the race. Source: paris-nice.fr official 2027 route (unveiled 16 Dec 
+ 2026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paris-nice-2027-stage-8@mens-wt
+DTSTAMP:20261218T015112Z
+DTSTART:20270314T124500Z
+DTEND:20270314T160000Z
+SUMMARY:🚴P-N S8 ⛰️5★
+LOCATION:Nice → Nice
+DESCRIPTION:Full name: Paris–Nice – Stage 8: Nice → Nice ⛰️ ★
+ ★★★★. Top 5 stage favourites (early picks – no betting market ye
+ t): Jonas Vingegaard\, Paul Seixas\, Remco Evenepoel\, Juan Ayuso\, Floria
+ n Lipowitz. Mountain stage\, 111km. Importance: ★★★★★ (5/5 expec
+ ted GC/race significance). Short\, explosive final day over the Col de Nic
+ e\, Col de Braus\, Col de Castillon\, Col de la Madone de Gorbio (11km at 
+ 7%) and Col d'Èze\, finishing on the Promenade des Anglais. Approx. Melbo
+ urne time: start 11:45pm Sun 14 Mar\, winner finishes ~3am Mon 15 Mar – 
+ estimated from typical stage timings\; official times are published closer
+  to the race. Source: paris-nice.fr official 2027 route (unveiled 16 Dec 2
+ 026)\; ProCyclingUK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271007-ind-aus@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271007T080000Z
+DTEND:20271007T160000Z
+SUMMARY:🏏IND-AUS (CWC)
+LOCATION:Newlands\, Cape Town
+DESCRIPTION:India v Australia (ICC Men's Cricket World Cup 2027\, ODI). Mel
+ bourne time: 7pm Thu 7 Oct. Group A. Day match\, 10:00 local. Where to wat
+ ch in Australia: Prime Video (exclusive for Australia's matches). Source: 
+ ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271012-aus-qualifier-a@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271012T080000Z
+DTEND:20271012T160000Z
+SUMMARY:🏏AUS-QA (CWC)
+LOCATION:Boland Park\, Paarl
+DESCRIPTION:Australia v Qualifier A (team TBC) (ICC Men's Cricket World Cup
+  2027\, ODI). Melbourne time: 7pm Tue 12 Oct. Group A. Day match\, 10:00 l
+ ocal. Where to watch in Australia: Prime Video (exclusive for Australia's 
+ matches). Source: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271015-zim-aus@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271015T103000Z
+DTEND:20271015T183000Z
+SUMMARY:🏏ZIM-AUS (CWC)
+LOCATION:Harare Sports Club\, Harare
+DESCRIPTION:Zimbabwe v Australia (ICC Men's Cricket World Cup 2027\, ODI). 
+ Melbourne time: 9:30pm Fri 15 Oct. Group A. Day match\, 12:30 local. Where
+  to watch in Australia: Prime Video (exclusive for Australia's matches). S
+ ource: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271018-aus-afg@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271018T080000Z
+DTEND:20271018T160000Z
+SUMMARY:🏏AUS-AFG (CWC)
+LOCATION:Buffalo Park\, KuGompo City (East London)
+DESCRIPTION:Australia v Afghanistan (ICC Men's Cricket World Cup 2027\, ODI
+ ). Melbourne time: 7pm Mon 18 Oct. Group A. Day match\, 10:00 local. Where
+  to watch in Australia: Prime Video (exclusive for Australia's matches). S
+ ource: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271022-aus-pak@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271022T080000Z
+DTEND:20271022T160000Z
+SUMMARY:🏏AUS-PAK (CWC)
+LOCATION:Boland Park\, Paarl
+DESCRIPTION:Australia v Pakistan (ICC Men's Cricket World Cup 2027\, ODI). 
+ Melbourne time: 7pm Fri 22 Oct. Group A. Day match\, 10:00 local. Where to
+  watch in Australia: Prime Video (exclusive for Australia's matches). Sour
+ ce: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271025-aus-sl@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271025T080000Z
+DTEND:20271025T160000Z
+SUMMARY:🏏AUS-SL (CWC)
+LOCATION:The Wanderers\, Johannesburg
+DESCRIPTION:Australia v Sri Lanka (ICC Men's Cricket World Cup 2027\, ODI).
+  Melbourne time: 7pm Mon 25 Oct. Super 7 – A2 (Australia) v B3 (pre-seed
+ ed Sri Lanka). Day match\, 10:00 local. Australia are pre-seeded as A2 in 
+ the Super 7 regardless of group position\; the opponent plays only if that
+  pre-seeded team qualifies (otherwise the team that takes its slot). Where
+  to watch in Australia: Prime Video (exclusive for Australia's matches). S
+ ource: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271028-ind-aus-super7@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271028T080000Z
+DTEND:20271028T160000Z
+SUMMARY:🏏IND-AUS (CWC)
+LOCATION:Mosi-oa-Tunya Stadium\, Victoria Falls
+DESCRIPTION:India v Australia (ICC Men's Cricket World Cup 2027\, ODI). Mel
+ bourne time: 7pm Thu 28 Oct. Super 7 – A1 (pre-seeded India) v A2 (Austr
+ alia). Day match\, 10:00 local. Australia are pre-seeded as A2 in the Supe
+ r 7 regardless of group position\; the opponent plays only if that pre-see
+ ded team qualifies (otherwise the team that takes its slot). Where to watc
+ h in Australia: Prime Video (exclusive for Australia's matches). Source: I
+ CC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271101-aus-nz@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271101T080000Z
+DTEND:20271101T160000Z
+SUMMARY:🏏AUS-NZ (CWC)
+LOCATION:Mosi-oa-Tunya Stadium\, Victoria Falls
+DESCRIPTION:Australia v New Zealand (ICC Men's Cricket World Cup 2027\, ODI
+ ). Melbourne time: 7pm Mon 1 Nov. Super 7 – A2 (Australia) v B1 (pre-see
+ ded New Zealand). Day match\, 10:00 local. Australia are pre-seeded as A2 
+ in the Super 7 regardless of group position\; the opponent plays only if t
+ hat pre-seeded team qualifies (otherwise the team that takes its slot). Wh
+ ere to watch in Australia: Prime Video (exclusive for Australia's matches)
+ . Source: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271105-aus-eng@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271105T080000Z
+DTEND:20271105T160000Z
+SUMMARY:🏏AUS-ENG (CWC)
+LOCATION:Kingsmead\, Durban
+DESCRIPTION:Australia v England (ICC Men's Cricket World Cup 2027\, ODI). M
+ elbourne time: 7pm Fri 5 Nov. Super 7 – A2 (Australia) v AB4 (pre-seeded
+  England). Day match\, 10:00 local. Australia are pre-seeded as A2 in the 
+ Super 7 regardless of group position\; the opponent plays only if that pre
+ -seeded team qualifies (otherwise the team that takes its slot). Where to 
+ watch in Australia: Prime Video (exclusive for Australia's matches). Sourc
+ e: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271109-sa-aus@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271109T103000Z
+DTEND:20271109T183000Z
+SUMMARY:🏏SA-AUS (CWC)
+LOCATION:St George's Park\, Gqeberha
+DESCRIPTION:South Africa v Australia (ICC Men's Cricket World Cup 2027\, OD
+ I). Melbourne time: 9:30pm Tue 9 Nov. Super 7 – B2 (pre-seeded South Afr
+ ica) v A2 (Australia). Day match\, 12:30 local. Australia are pre-seeded a
+ s A2 in the Super 7 regardless of group position\; the opponent plays only
+  if that pre-seeded team qualifies (otherwise the team that takes its slot
+ ). Where to watch in Australia: Prime Video (exclusive for Australia's mat
+ ches). Source: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cricket-cwc-2027-20271113-aus-pak-super7@sport-cal
+DTSTAMP:20261218T015112Z
+DTSTART:20271113T080000Z
+DTEND:20271113T160000Z
+SUMMARY:🏏AUS-PAK (CWC)
+LOCATION:Mangaung Oval\, Bloemfontein
+DESCRIPTION:Australia v Pakistan (ICC Men's Cricket World Cup 2027\, ODI). 
+ Melbourne time: 7pm Sat 13 Nov. Super 7 – A2 (Australia) v A3 (pre-seede
+ d Pakistan). Day match\, 10:00 local. Australia are pre-seeded as A2 in th
+ e Super 7 regardless of group position\; the opponent plays only if that p
+ re-seeded team qualifies (otherwise the team that takes its slot). Where t
+ o watch in Australia: Prime Video (exclusive for Australia's matches). Sou
+ rce: ICC fixture schedule (1 Oct 2026)\; cricket.com.au.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dirty-docker-2027@vic-cycling
+DTSTAMP:20261218T015112Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:🚲Docker TBC
+LOCATION:Fiesta Village\, Lancefield Park\, Lancefield\, VIC
+DESCRIPTION:Full name: 🚲 (DATE TBC) The Dirty Docker (gravel). DATE NOT 
+ CONFIRMED – estimated from its usual second-weekend-of-October slot (202
+ 5: Fri 10–Sun 12 Oct\; 2026: Sat 10–Sun 11 Oct\, main gravel rides on 
+ the Sunday). Mitch Docker's gravel festival in the Macedon Ranges: 2026 op
+ tions were the Pot 65km\, Schooner 110km\, Pint 140km and Lanny Loop 15km\
+ , plus cyclocross and a trail run. Source: lifeinthepeloton.com / racerost
+ er.com (2027 date not yet announced)
+URL:https://www.lifeinthepeloton.com/dirty-docker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dirty-warrny-2027@vic-cycling
+DTSTAMP:20261218T015112Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:🚲Warrny TBC
+LOCATION:Mount Moriac (Geelong) → Warrnambool\, VIC
+DESCRIPTION:Full name: 🚲 (DATE TBC) Dirty Warrny (gravel). DATE NOT CONF
+ IRMED – estimated from its usual Saturday-in-early/mid-November slot (20
+ 25 edition planned for Sat 8 Nov but cancelled\; returned in November 2026
+ ). Point-to-point gravel ride to Warrnambool: Geelong (Mount Moriac) > War
+ rnambool 230km+\, Forrest > Warrnambool ~140km and Timboon > Warrnambool ~
+ 80km (2025 options). Source: raceroster.com\; Cyclingnews (2027 date not y
+ et announced)
+URL:https://www.dirtywarrny.com.au
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

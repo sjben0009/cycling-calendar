@@ -47,27 +47,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-gavere-mvdp-v-wva-20261226@mens-wt
-DTSTAMP:20261218T015112Z
-DTSTART:20261226T140000Z
-DTEND:20261226T150500Z
+DTSTAMP:20261221T004500Z
+DTSTART:20261226T141000Z
+DTEND:20261226T151500Z
 SUMMARY:🚴CX Gavere
 LOCATION:Gavere\, Belgium
 DESCRIPTION:Full name: CX World Cup Gavere. Top 5 favourites (early picks 
- – start lists not yet confirmed): Mathieu van der Poel\, Wout van Aert\,
-  Thibau Nys\, Michael Vanthourenhout\, Emiel Verstrynge. Where to watch in
-  Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on 
- current rights deals – check the guide closer to the day). Approx. Melbo
- urne time: start 1am Sun 27 Dec\, winner finishes ~2:05am Sun 27 Dec (esti
- mated from typical start times and previous editions – check closer to t
- he day). Cyclocross World Cup round 6 (Boxing Day). Source: UCI CX calenda
- r\, team announcements and cycling press (Dec 2026).
+ – no betting market yet\; based on announced race programmes): Mathieu v
+ an der Poel\, Wout van Aert\, Thibau Nys\, Michael Vanthourenhout\, Emiel 
+ Verstrynge. Where to watch in Australia: Stan Sport (paid: Stan subscripti
+ on + Sport add-on) (based on current rights deals – check the guide clos
+ er to the day). Approx. Melbourne time: start 1:10am Sun 27 Dec\, winner f
+ inishes ~2:15am Sun 27 Dec (official elite men's start 15:10 local\; finis
+ h estimated from previous editions). Cyclocross World Cup round 6 (Boxing 
+ Day). Source: Velora race page (start times)\, Wout van Aert's announced C
+ X programme (ProCyclingUK\, 30 Nov 2026)\, UCI CX calendar\, team announce
+ ments and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-namur-20261227@mens-wt
-DTSTAMP:20261218T015112Z
-DTSTART:20261227T140000Z
-DTEND:20261227T150500Z
+DTSTAMP:20261221T004500Z
+DTSTART:20261227T141000Z
+DTEND:20261227T151500Z
 SUMMARY:🚴CX Namur
 LOCATION:Namur\, Belgium
 DESCRIPTION:Full name: CX World Cup Namur. Top 5 favourites (early picks 
@@ -75,17 +77,18 @@ DESCRIPTION:Full name: CX World Cup Namur. Top 5 favourites (early picks
  Emiel Verstrynge\, Joran Wyseure\, Cameron Mason. Where to watch in Austra
  lia: Stan Sport (paid: Stan subscription + Sport add-on) (based on current
   rights deals – check the guide closer to the day). Approx. Melbourne ti
- me: start 1am Mon 28 Dec\, winner finishes ~2:05am Mon 28 Dec (estimated f
- rom typical start times and previous editions – check closer to the day)
- . Cyclocross World Cup round 7 – steep citadel course. Source: UCI CX ca
- lendar\, team announcements and cycling press (Dec 2026).
+ me: start 1:10am Mon 28 Dec\, winner finishes ~2:15am Mon 28 Dec (official
+  elite men's start 15:10 local\; finish estimated from previous editions).
+  Cyclocross World Cup round 7 – steep citadel course. Source: UCI CX Wor
+ ld Cup official programme (start times)\, UCI CX calendar\, team announcem
+ ents and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-besanon-20261229@mens-wt
-DTSTAMP:20261218T015112Z
-DTSTART:20261229T140000Z
-DTEND:20261229T150500Z
+DTSTAMP:20261221T004500Z
+DTSTART:20261229T141000Z
+DTEND:20261229T151500Z
 SUMMARY:🚴CX Besançon
 LOCATION:Besançon\, France
 DESCRIPTION:Full name: CX World Cup Besançon. Top 5 favourites (early pick
@@ -93,26 +96,28 @@ DESCRIPTION:Full name: CX World Cup Besançon. Top 5 favourites (early pick
  , Emiel Verstrynge\, Joran Wyseure\, Cameron Mason. Where to watch in Aust
  ralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on curre
  nt rights deals – check the guide closer to the day). Approx. Melbourne 
- time: start 1am Wed 30 Dec\, winner finishes ~2:05am Wed 30 Dec (estimated
-  from typical start times and previous editions – check closer to the da
- y). Cyclocross World Cup round 8. Source: UCI CX calendar\, team announcem
- ents and cycling press (Dec 2026).
+ time: start 1:10am Wed 30 Dec\, winner finishes ~2:15am Wed 30 Dec (offici
+ al elite men's start 15:10 local\; finish estimated from previous editions
+ ). Cyclocross World Cup round 8. Source: Velora race page (start times)\, 
+ UCI CX calendar\, team announcements and cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-superprestige-diegem-night-race-wva-20261230@mens-wt
-DTSTAMP:20261218T015112Z
-DTSTART:20261230T194500Z
-DTEND:20261230T205000Z
+DTSTAMP:20261221T004500Z
+DTSTART:20261230T190000Z
+DTEND:20261230T200500Z
 SUMMARY:🚴CX Diegem
 LOCATION:Diegem\, Belgium
 DESCRIPTION:Full name: CX Superprestige Diegem (night race). Top 5 favourit
  es (early picks – start lists not yet confirmed): Wout van Aert\, Thibau
   Nys\, Michael Vanthourenhout\, Emiel Verstrynge\, Joran Wyseure. Approx. 
- Melbourne time: start 6:45am Thu 31 Dec\, winner finishes ~7:50am Thu 31 D
- ec (estimated from typical start times and previous editions – check clo
- ser to the day). Superprestige night race under floodlights. Source: UCI C
- X calendar\, team announcements and cycling press (Dec 2026).
+ Melbourne time: start 6am Thu 31 Dec\, winner finishes ~7:05am Thu 31 Dec 
+ (official elite men's start 20:00 local\; finish estimated from previous e
+ ditions). Superprestige night race under floodlights. Source: Superprestig
+ e official programme (start times)\, Wout van Aert's announced CX programm
+ e (ProCyclingUK\, 30 Nov 2026)\, UCI CX calendar\, team announcements and 
+ cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -133,9 +138,9 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-zonhoven-mvdp-v-wva-20270103@mens-wt
-DTSTAMP:20261218T015112Z
-DTSTART:20270103T140000Z
-DTEND:20270103T150500Z
+DTSTAMP:20261221T004500Z
+DTSTART:20270103T141000Z
+DTEND:20270103T151500Z
 SUMMARY:🚴CX Zonhoven
 LOCATION:Zonhoven\, Belgium
 DESCRIPTION:Full name: CX World Cup Zonhoven. Top 5 favourites (early picks
@@ -143,10 +148,12 @@ DESCRIPTION:Full name: CX World Cup Zonhoven. Top 5 favourites (early picks
  , Thibau Nys\, Michael Vanthourenhout\, Emiel Verstrynge. Where to watch i
  n Australia: Stan Sport (paid: Stan subscription + Sport add-on) (based on
   current rights deals – check the guide closer to the day). Approx. Melb
- ourne time: start 1am Mon 4 Jan\, winner finishes ~2:05am Mon 4 Jan (estim
- ated from typical start times and previous editions – check closer to th
- e day). Cyclocross World Cup round 9 – the sand pit. Source: UCI CX cale
- ndar\, team announcements and cycling press (Dec 2026).
+ ourne time: start 1:10am Mon 4 Jan\, winner finishes ~2:15am Mon 4 Jan (of
+ ficial elite men's start 15:10 local\; finish estimated from previous edit
+ ions). Cyclocross World Cup round 9 – the sand pit. Source: UCI CX World
+  Cup official programme (start times)\, Wout van Aert's announced CX progr
+ amme (ProCyclingUK\, 30 Nov 2026)\, UCI CX calendar\, team announcements a
+ nd cycling press (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

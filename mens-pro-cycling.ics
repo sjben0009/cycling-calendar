@@ -47,22 +47,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-gavere-mvdp-v-wva-20261226@mens-wt
-DTSTAMP:20261221T004500Z
+DTSTAMP:20261226T003718Z
 DTSTART:20261226T141000Z
 DTEND:20261226T151500Z
 SUMMARY:🚴CX Gavere
 LOCATION:Gavere\, Belgium
 DESCRIPTION:Full name: CX World Cup Gavere. Top 5 favourites (early picks 
  – no betting market yet\; based on announced race programmes): Mathieu v
- an der Poel\, Wout van Aert\, Thibau Nys\, Michael Vanthourenhout\, Emiel 
- Verstrynge. Where to watch in Australia: Stan Sport (paid: Stan subscripti
+ an der Poel\, Wout van Aert\, Thibau Nys\, Tibor Del Grosso\, Michael Vant
+ hourenhout. Where to watch in Australia: Stan Sport (paid: Stan subscripti
  on + Sport add-on) (based on current rights deals – check the guide clos
  er to the day). Approx. Melbourne time: start 1:10am Sun 27 Dec\, winner f
  inishes ~2:15am Sun 27 Dec (official elite men's start 15:10 local\; finis
  h estimated from previous editions). Cyclocross World Cup round 6 (Boxing 
- Day). Source: Velora race page (start times)\, Wout van Aert's announced C
- X programme (ProCyclingUK\, 30 Nov 2026)\, UCI CX calendar\, team announce
- ments and cycling press (Dec 2026).
+ Day). Source: ProCyclingUK Gavere preview (23 Dec 2026)\, Velora race page
+  (start times)\, Wout van Aert's announced CX programme (ProCyclingUK\, 30
+  Nov 2026)\, UCI CX calendar\, team announcements and cycling press (Dec 2
+ 026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2739,14 +2740,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:alm-2627-mw10-mvfc@sport-cal
-DTSTAMP:20261217T113338Z
-DTSTART:20261229T080000Z
-DTEND:20261229T095500Z
+DTSTAMP:20261226T003718Z
+DTSTART:20261229T084500Z
+DTEND:20261229T104000Z
 SUMMARY:⚽MVC-WEL (ALM)
 LOCATION:AAMI Park\, Melbourne
 DESCRIPTION:Melbourne Victory v Wellington Phoenix (A-League Men MW10). Mel
- bourne time: 7pm Tue 29 Dec. A-League Men 2026/27\, matchweek 10. Source: 
- Melbourne Victory fixture.
+ bourne time: 7:45pm Tue 29 Dec. A-League Men 2026/27\, matchweek 10. Kick-
+ off 7:45pm local (AAMI Park) – pushed back from 7pm by the APL due to an
+  extreme heat forecast. Source: Melbourne Victory fixture\; Melbourne Vict
+ ory "Kick-off adjusted" (24 Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

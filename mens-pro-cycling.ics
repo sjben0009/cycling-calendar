@@ -249,58 +249,61 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aus-road-nationals-time-trials-2027@mens-wt
-DTSTAMP:20261217T015407Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270108
+DTSTAMP:20261227T003905Z
+DTSTART:20270107T064000Z
+DTEND:20270107T083000Z
 SUMMARY:🚴AUS Nats TT
-LOCATION:Perth High Performance Centre\, WA
-DESCRIPTION:Full name: Aus Road Nationals – Time Trials · TTs ~12pm–3:
- 30pm. Top 5 favourites (early picks – start lists not yet confirmed): Lu
- ke Plapp\, Jay Vine\, Kelland O'Brien\, Ben O'Connor\, Chris Harper. Where
-  to watch in Australia: SBS On Demand highlights (time trials were highlig
- hts-only in 2026) (based on current rights deals – check the guide close
- r to the day). Typical daily stage in Melbourne time: starts ~12pm\, winne
- r finishes ~3:30pm – varies by stage; estimated from previous editions. 
- Non-WorldTour. Australian national championships – elite TTs across thes
- e two days. Source: UCI 2027 calendars\, race organisers and cycling press
- .
+LOCATION:Bold Park circuit\, Perth\, WA
+DESCRIPTION:Full name: Aus Road Nationals – Men's Elite Individual Time T
+ rial. Top 5 favourites (based on announced riders – no betting market ye
+ t): Jay Vine\, Luke Plapp\, Luke Durbridge\, Kelland O'Brien\, Michael Sto
+ rer. Where to watch in Australia: SBS On Demand (all races streamed live a
+ nd free\, per SBS) (based on current rights deals – check the guide clos
+ er to the day). Approx. Melbourne time: start 5:40pm Thu 7 Jan (first ride
+ r)\, winner finishes ~7:30pm Thu 7 Jan (official schedule: first start 2:4
+ 0pm\, last start 3:39pm\, last rider finishes ~4:32pm Perth time). 4 laps\
+ , 38.4km\, 436m elevation. Non-WorldTour. Australian national championship
+ s. Source: roadnationals.org.au official schedule (provisional as at 10 Oc
+ t 2026\; Perth local times) and "Riders confirmed" (15 Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aus-road-nationals-criteriums-2027@mens-wt
-DTSTAMP:20261217T015407Z
-DTSTART:20270108T113000Z
-DTEND:20270108T123000Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270108T100000Z
+DTEND:20270108T111500Z
 SUMMARY:🚴AUS Nats Crit
 LOCATION:Northbridge\, Perth WA
-DESCRIPTION:Full name: Aus Road Nationals – Criteriums. Top 5 favourites 
- (early picks – start lists not yet confirmed): Sam Welsford\, Kaden Grov
- es\, Blake Quick\, Michael Matthews\, Brady Gilmore. Where to watch in Aus
- tralia: SBS / SBS VICELAND and SBS On Demand (free) (based on current righ
- ts deals – check the guide closer to the day). Approx. Melbourne time: s
- tart 10:30pm Fri 8 Jan\, winner finishes ~11:30pm Fri 8 Jan (estimated fro
- m typical start times and previous editions – check closer to the day). 
- Non-WorldTour. Australian national championships. Source: UCI 2027 calenda
- rs\, race organisers and cycling press.
+DESCRIPTION:Full name: Aus Road Nationals – Men's Elite Criterium. Top 5 
+ favourites (based on announced riders – no betting market yet): Sam Wels
+ ford\, Brady Gilmore\, Kelland O'Brien\, Oliver Bleddyn\, Luke Plapp. Wher
+ e to watch in Australia: SBS / SBS VICELAND and SBS On Demand (free) (base
+ d on current rights deals – check the guide closer to the day). Approx. 
+ Melbourne time: start 9pm Fri 8 Jan\, winner finishes ~10:15pm Fri 8 Jan (
+ official schedule: 6pm start\, ~7:15pm finish Perth time). 70 min + 3 laps
+  of a 1.2km Northbridge circuit. Non-WorldTour. Australian national champi
+ onships. Source: roadnationals.org.au official schedule (provisional as at
+  10 Oct 2026\; Perth local times) and "Riders confirmed" (15 Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aus-road-nationals-road-races-2027@mens-wt
-DTSTAMP:20261217T015407Z
-DTSTART:20270110T000000Z
-DTEND:20270110T043000Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270110T065000Z
+DTEND:20270110T104000Z
 SUMMARY:🚴AUS Nats RR
-LOCATION:Kings Park & Perth CBD\, WA
+LOCATION:Kings Park\, Perth\, WA
 DESCRIPTION:Full name: Aus Road Nationals – Men's Road Race. Top 5 favour
- ites (early picks – start lists not yet confirmed): Jay Vine\, Luke Plap
- p\, Michael Matthews\, Ben O'Connor\, Chris Harper. Where to watch in Aust
- ralia: SBS / SBS VICELAND and SBS On Demand (free) (based on current right
- s deals – check the guide closer to the day). Approx. Melbourne time: st
- art 11am Sun 10 Jan\, winner finishes ~3:30pm Sun 10 Jan (estimated from t
- ypical start times and previous editions – check closer to the day). Non
- -WorldTour. Australian national championships – elite men's road race ex
- pected on the Sunday (10 Jan)\; Luke Durbridge's final pro race. Source: U
- CI 2027 calendars\, race organisers and cycling press.
+ ites (based on announced riders – no betting market yet): Jay Vine\, Luk
+ e Plapp\, Jai Hindley\, Michael Storer\, Brady Gilmore. Where to watch in 
+ Australia: SBS / SBS VICELAND and SBS On Demand (free) (based on current r
+ ights deals – check the guide closer to the day). Approx. Melbourne time
+ : start 5:50pm Sun 10 Jan\, winner finishes ~9:40pm Sun 10 Jan (official s
+ chedule: 2:50pm start\, first finisher ~6:40pm Perth time). 13 laps of the
+  13.6km Kings Park circuit\, 177km\, 2\,509m elevation. Non-WorldTour. Aus
+ tralian national championships – Luke Durbridge's final pro race. Source
+ : roadnationals.org.au official schedule (provisional as at 10 Oct 2026\; 
+ Perth local times) and "Riders confirmed" (15 Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -403,20 +406,158 @@ DESCRIPTION:Full name: Strade Bianche. Top 5 favourites (early picks – st
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tirreno-adriatico-2027@mens-wt
-DTSTAMP:20261217T015407Z
-DTSTART;VALUE=DATE:20270308
-DTEND;VALUE=DATE:20270315
-SUMMARY:🚴Tirreno
-LOCATION:Italy
-DESCRIPTION:Full name: Tirreno–Adriatico · stages ~10pm–2:30am. Top 5 
- favourites (early picks – start lists not yet confirmed): Isaac del Toro
- \, Juan Ayuso\, Jonas Vingegaard\, Tom Pidcock\, Jai Hindley. Where to wat
- ch in Australia: SBS / SBS VICELAND and SBS On Demand (free) (based on cur
- rent rights deals – check the guide closer to the day). Typical daily st
- age in Melbourne time: starts ~10pm\, winner finishes ~2:30am (next day) 
- – varies by stage; estimated from previous editions. Stage race. Source:
-  UCI 2027 calendars\, race organisers and cycling press.
+UID:tirreno-adriatico-2027-stage-1@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270308T130000Z
+DTEND:20270308T160000Z
+SUMMARY:🚴TA S1 ⏱️3★
+LOCATION:Lido di Camaiore → Lido di Camaiore
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 1: Lido di Camaiore 
+ → Lido di Camaiore ⏱️ ★★★☆☆. Top 5 stage favourites (early
+  picks – no betting market yet): Filippo Ganna\, Brandon McNulty\, Wout 
+ van Aert\, Jonas Vingegaard\, Paul Seixas. Overall Tirreno–Adriatico fav
+ ourites (early picks – no betting market yet): Jonas Vingegaard\, Isaac 
+ del Toro\, Paul Seixas\, Brandon McNulty\, Wout van Aert. Where to watch i
+ n Australia: SBS / SBS VICELAND and SBS On Demand (free) (based on current
+  rights deals – check the guide closer to the day). Individual time tria
+ l\, 9.9km. Importance: ★★★☆☆ (3/5 expected GC/race significance)
+ . Flat seafront time trial with a turn in Viareggio – first GC gaps\, Ga
+ nna has won four of the last five openers. Approx. Melbourne time: first r
+ iders ~12am Tue 9 Mar\, last rider/winner finishes ~3am Tue 9 Mar – esti
+ mated from typical time-trial timings\; official start times are published
+  closer to the race. Source: RCS Sport 2027 route presentation (21 Dec 202
+ 6) via Domestique\, ProCyclingUK\, OA Sport and Escape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-2@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270309T113500Z
+DTEND:20270309T160000Z
+SUMMARY:🚴TA S2 〰️4★
+LOCATION:Camaiore → San Gimignano
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 2: Camaiore → San Gi
+ mignano 〰️ ★★★★☆. Top 5 stage favourites (early picks – no
+  betting market yet): Wout van Aert\, Isaac del Toro\, Paul Seixas\, Jonas
+  Vingegaard\, Brandon McNulty. Where to watch in Australia: SBS / SBS VICE
+ LAND and SBS On Demand (free) (based on current rights deals – check the
+  guide closer to the day). Hilly stage with gravel\, 172km. Importance: 
+ ★★★★☆ (4/5 expected GC/race significance). Two passes of a 5.3km
+  gravel sector\, then the 15% ramp and cobbles up into San Gimignano – f
+ irst real GC test. Approx. Melbourne time: start 10:35pm Tue 9 Mar\, winne
+ r finishes ~3am Wed 10 Mar – estimated from typical stage timings\; offi
+ cial times are published closer to the race. Source: RCS Sport 2027 route 
+ presentation (21 Dec 2026) via Domestique\, ProCyclingUK\, OA Sport and Es
+ cape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-3@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270310T120500Z
+DTEND:20270310T160000Z
+SUMMARY:🚴TA S3 🏁2★
+LOCATION:Indicatore → Narni
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 3: Indicatore → Narn
+ i 🏁 ★★☆☆☆. Top 5 stage favourites (early picks – no betting
+  market yet): Jonathan Milan\, Wout van Aert\, Filippo Ganna\, Brandon McN
+ ulty\, Isaac del Toro. Where to watch in Australia: SBS / SBS VICELAND and
+  SBS On Demand (free) (based on current rights deals – check the guide c
+ loser to the day). Flat stage\, 162km. Importance: ★★☆☆☆ (2/5 ex
+ pected GC/race significance). Climb to Todi mid-stage\, then a straightfor
+ ward run to Narni – expected bunch sprint. Approx. Melbourne time: start
+  11:05pm Wed 10 Mar\, winner finishes ~3am Thu 11 Mar – estimated from t
+ ypical stage timings\; official times are published closer to the race. So
+ urce: RCS Sport 2027 route presentation (21 Dec 2026) via Domestique\, Pro
+ CyclingUK\, OA Sport and Escape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-4@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270311T095500Z
+DTEND:20270311T160000Z
+SUMMARY:🚴TA S4 ⛰️5★
+LOCATION:Costacciaro → San Marino
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 4: Costacciaro → San
+  Marino ⛰️ ★★★★★. Top 5 stage favourites (early picks – no
+  betting market yet): Jonas Vingegaard\, Isaac del Toro\, Paul Seixas\, Br
+ andon McNulty\, Wout van Aert. Where to watch in Australia: SBS / SBS VICE
+ LAND and SBS On Demand (free) (based on current rights deals – check the
+  guide closer to the day). Mountain stage\, 216km. Importance: ★★★
+ ★★ (5/5 expected GC/race significance). Queen stage: ~4\,000m climbing
+  over Col di Casenova\, Passo di Viamaggio and San Leo\, then a 6.5km uphi
+ ll finish in San Marino (ramps to 15%) – the only summit finish and the 
+ first foreign finish in race history. Approx. Melbourne time: start 8:55pm
+  Thu 11 Mar\, winner finishes ~3am Fri 12 Mar – estimated from typical s
+ tage timings\; official times are published closer to the race. Source: RC
+ S Sport 2027 route presentation (21 Dec 2026) via Domestique\, ProCyclingU
+ K\, OA Sport and Escape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-5@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270312T112500Z
+DTEND:20270312T160000Z
+SUMMARY:🚴TA S5 〰️4★
+LOCATION:Riccione → Piandimeleto
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 5: Riccione → Piandi
+ meleto 〰️ ★★★★☆. Top 5 stage favourites (early picks – no 
+ betting market yet): Isaac del Toro\, Jonas Vingegaard\, Paul Seixas\, Bra
+ ndon McNulty\, Wout van Aert. Where to watch in Australia: SBS / SBS VICEL
+ AND and SBS On Demand (free) (based on current rights deals – check the 
+ guide closer to the day). Hilly stage\, 179km. Importance: ★★★★☆
+  (4/5 expected GC/race significance). Via Urbino and the steep Cippo di Ca
+ rpegna (~6km\, ramps to 14–15%)\, then a technical descent to the finish
+  – a big GC day. Approx. Melbourne time: start 10:25pm Fri 12 Mar\, winn
+ er finishes ~3am Sat 13 Mar – estimated from typical stage timings\; off
+ icial times are published closer to the race. Source: RCS Sport 2027 route
+  presentation (21 Dec 2026) via Domestique\, ProCyclingUK\, OA Sport and E
+ scape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-6@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270313T105500Z
+DTEND:20270313T160000Z
+SUMMARY:🚴TA S6 〰️3★
+LOCATION:Cagli → Matelica
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 6: Cagli → Matelica 
+ 〰️ ★★★☆☆. Top 5 stage favourites (early picks – no betting
+  market yet): Wout van Aert\, Isaac del Toro\, Paul Seixas\, Jonas Vingega
+ ard\, Brandon McNulty. Where to watch in Australia: SBS / SBS VICELAND and
+  SBS On Demand (free) (based on current rights deals – check the guide c
+ loser to the day). Hilly stage\, 197km. Importance: ★★★☆☆ (3/5 e
+ xpected GC/race significance). Never-flat circuit around Matelica with two
+  climbs towards Monte San Vicino and a fast technical descent to the line 
+ – a last chance for GC attacks. Approx. Melbourne time: start 9:55pm Sat
+  13 Mar\, winner finishes ~3am Sun 14 Mar – estimated from typical stage
+  timings\; official times are published closer to the race. Source: RCS Sp
+ ort 2027 route presentation (21 Dec 2026) via Domestique\, ProCyclingUK\, 
+ OA Sport and Escape Collective.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tirreno-adriatico-2027-stage-7@mens-wt
+DTSTAMP:20261227T003905Z
+DTSTART:20270314T115000Z
+DTEND:20270314T160000Z
+SUMMARY:🚴TA S7 🏁1★
+LOCATION:Tolentino → San Benedetto del Tronto
+DESCRIPTION:Full name: Tirreno–Adriatico – Stage 7: Tolentino → San B
+ enedetto del Tronto 🏁 ★☆☆☆☆. Top 5 stage favourites (early pi
+ cks – no betting market yet): Jonathan Milan\, Wout van Aert\, Filippo G
+ anna\, Brandon McNulty\, Isaac del Toro. Where to watch in Australia: SBS 
+ / SBS VICELAND and SBS On Demand (free) (based on current rights deals –
+  check the guide closer to the day). Flat stage\, 171km. Importance: ★
+ ☆☆☆☆ (1/5 expected GC/race significance). Rolling start\, flat fin
+ al 70km and five ~15km finishing laps – the traditional sprint finale. A
+ pprox. Melbourne time: start 10:50pm Sun 14 Mar\, winner finishes ~3am Mon
+  15 Mar – estimated from typical stage timings\; official times are publ
+ ished closer to the race. Source: RCS Sport 2027 route presentation (21 De
+ c 2026) via Domestique\, ProCyclingUK\, OA Sport and Escape Collective.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2306,50 +2447,56 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfc-20270206-arsenal-liverpool@sport-cal
-DTSTAMP:20261217T113338Z
-DTSTART:20270206T150000Z
-DTEND:20270206T165500Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270207T163000Z
+DTEND:20270207T182500Z
 SUMMARY:⚽ARS-LIV (EPL)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Arsenal v Liverpool (EPL). Melbourne time: 2am Sun 7 Feb. Premi
- er League. Kick-off provisional (3pm UK) – TV selections and final time 
- TBC. Source: Liverpool FC / Premier League / UEFA fixtures.
+DESCRIPTION:Arsenal v Liverpool (EPL). Melbourne time: 3:30am Mon 8 Feb. Pr
+ emier League. Kick-off 4:30pm local (Sun 7 Feb\, moved from Sat 6 Feb for 
+ Sky Sports). Source: Liverpool FC "Premier League: Four fixture changes fo
+ r Liverpool in February" (22 Dec 2026) / Premier League broadcast selectio
+ ns.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfc-20270210-coventry-city-liverpool@sport-cal
-DTSTAMP:20261217T113338Z
-DTSTART:20270210T200000Z
-DTEND:20270210T215500Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270210T193000Z
+DTEND:20270210T212500Z
 SUMMARY:⚽COV-LIV (EPL)
 LOCATION:Coventry Building Society Arena\, Coventry
-DESCRIPTION:Coventry City v Liverpool (EPL). Melbourne time: 7am Thu 11 Feb
- . Premier League. Kick-off provisional (8pm UK) – TV selections and fina
- l time TBC. Source: Liverpool FC / Premier League / UEFA fixtures.
+DESCRIPTION:Coventry City v Liverpool (EPL). Melbourne time: 6:30am Thu 11 
+ Feb. Premier League. Kick-off 7:30pm local (TNT Sports). Source: Liverpool
+  FC "Premier League: Four fixture changes for Liverpool in February" (22 D
+ ec 2026) / Premier League broadcast selections.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfc-20270220-liverpool-hull-city@sport-cal
-DTSTAMP:20261217T113338Z
-DTSTART:20270220T150000Z
-DTEND:20270220T165500Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270221T140000Z
+DTEND:20270221T155500Z
 SUMMARY:⚽LIV-HUL (EPL)
 LOCATION:Anfield\, Liverpool
-DESCRIPTION:Liverpool v Hull City (EPL). Melbourne time: 2am Sun 21 Feb. Pr
- emier League. Kick-off provisional (3pm UK) – TV selections and final ti
- me TBC. Source: Liverpool FC / Premier League / UEFA fixtures.
+DESCRIPTION:Liverpool v Hull City (EPL). Melbourne time: 1am Mon 22 Feb. Pr
+ emier League. Kick-off 2pm local (Sun 21 Feb\, moved from Sat 20 Feb for S
+ ky Sports). Source: Liverpool FC "Premier League: Four fixture changes for
+  Liverpool in February" (22 Dec 2026) / Premier League broadcast selection
+ s.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lfc-20270227-tottenham-liverpool@sport-cal
-DTSTAMP:20261217T113338Z
-DTSTART:20270227T150000Z
-DTEND:20270227T165500Z
+DTSTAMP:20261227T003905Z
+DTSTART:20270227T173000Z
+DTEND:20270227T192500Z
 SUMMARY:⚽TOT-LIV (EPL)
 LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:Tottenham v Liverpool (EPL). Melbourne time: 2am Sun 28 Feb. Pr
- emier League. Kick-off provisional (3pm UK) – TV selections and final ti
- me TBC. Source: Liverpool FC / Premier League / UEFA fixtures.
+DESCRIPTION:Tottenham v Liverpool (EPL). Melbourne time: 4:30am Sun 28 Feb.
+  Premier League. Kick-off 5:30pm local (Sky Sports). Source: Liverpool FC 
+ "Premier League: Four fixture changes for Liverpool in February" (22 Dec 2
+ 026) / Premier League broadcast selections.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4090,6 +4237,32 @@ DESCRIPTION:Full name: 🚲 (DATE TBC) The Dirty Pig & Whistle (gravel). DA
  s in 2026 (160km in 2025)\; gravel start ~7am. Supports Big Brothers Big S
  isters. Source: raceroster.com (2027 date not yet announced)
 URL:https://www.pigandwhistle.cc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270113-liverpool-crystal-palace-efl-sf1@sport-cal
+DTSTAMP:20261227T003905Z
+DTSTART:20270113T200000Z
+DTEND:20270113T215500Z
+SUMMARY:⚽LIV-CRY (EFL)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Liverpool v Crystal Palace (EFL). Melbourne time: 7am Thu 14 Ja
+ n. Carabao Cup semi-final\, first leg. Kick-off 8pm local (Sky Sports). So
+ urce: Liverpool FC "Liverpool v Crystal Palace: Carabao Cup semi-final fix
+ ture details" (Dec 2026).
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lfc-20270203-crystal-palace-liverpool-efl-sf2@sport-cal
+DTSTAMP:20261227T003905Z
+DTSTART:20270203T200000Z
+DTEND:20270203T215500Z
+SUMMARY:⚽CRY-LIV (EFL)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:Crystal Palace v Liverpool (EFL). Melbourne time: 7am Thu 4 Feb
+ . Carabao Cup semi-final\, second leg. Kick-off 8pm local (Sky Sports / IT
+ V). Source: Liverpool FC "Liverpool v Crystal Palace: Carabao Cup semi-fin
+ al fixture details" (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

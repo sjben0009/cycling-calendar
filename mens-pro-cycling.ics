@@ -88,20 +88,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cx-cx-world-cup-besanon-20261229@mens-wt
-DTSTAMP:20261221T004500Z
+DTSTAMP:20261228T003519Z
 DTSTART:20261229T141000Z
 DTEND:20261229T151500Z
 SUMMARY:🚴CX Besançon
 LOCATION:Besançon\, France
-DESCRIPTION:Full name: CX World Cup Besançon. Top 5 favourites (early pick
- s – start lists not yet confirmed): Thibau Nys\, Michael Vanthourenhout\
- , Emiel Verstrynge\, Joran Wyseure\, Cameron Mason. Where to watch in Aust
- ralia: Stan Sport (paid: Stan subscription + Sport add-on) (based on curre
- nt rights deals – check the guide closer to the day). Approx. Melbourne 
- time: start 1:10am Wed 30 Dec\, winner finishes ~2:15am Wed 30 Dec (offici
- al elite men's start 15:10 local\; finish estimated from previous editions
- ). Cyclocross World Cup round 8. Source: Velora race page (start times)\, 
- UCI CX calendar\, team announcements and cycling press (Dec 2026).
+DESCRIPTION:Full name: CX World Cup Besançon. Top 5 favourites (based on c
+ onfirmed start list – no betting market yet): Thibau Nys\, Tibor Del Gro
+ sso\, Michael Vanthourenhout\, Joran Wyseure\, Laurens Sweeck. Where to wa
+ tch in Australia: Stan Sport (paid: Stan subscription + Sport add-on) (bas
+ ed on current rights deals – check the guide closer to the day). Approx.
+  Melbourne time: start 1:10am Wed 30 Dec\, winner finishes ~2:15am Wed 30 
+ Dec (official elite men's start 15:10 local\; finish estimated from previo
+ us editions). Cyclocross World Cup round 8. Source: UCI CX World Cup offic
+ ial programme and men elite participants list (24 Dec 2026)\, Velora race 
+ page (start times)\, UCI CX calendar\, team announcements and cycling pres
+ s (Dec 2026).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
